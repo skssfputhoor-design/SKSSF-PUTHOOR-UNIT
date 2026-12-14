@@ -1,0 +1,18 @@
+{
+  "name": "skssf-puthoor-unit-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SKSSF Puthoor Unit website with Decap CMS admin panel",
+  "scripts": {
+    "build": "node scripts/build.js"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.33.5"
+  }
+}

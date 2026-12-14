@@ -1,0 +1,77 @@
+# ---------------------------------------------------------------
+# SKSSF Puthoor Unit - admin panel settings (Decap CMS)
+# CHANGE the two lines marked  <<< CHANGE  before using the admin.
+# ---------------------------------------------------------------
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/YOUR-REPOSITORY-NAME   # <<< CHANGE  (example: skssfputhoor/website)
+  branch: main
+
+site_url: https://YOUR-SITE.netlify.app             # <<< CHANGE  (your website address)
+display_url: https://YOUR-SITE.netlify.app          # <<< CHANGE  (same address)
+
+media_folder: "site/assets/uploads"
+public_folder: "/assets/uploads"
+
+slug:
+  encoding: "ascii"
+  clean_accents: true
+
+collections:
+  # -------------------------- BLOGS --------------------------
+  - name: "blogs"
+    label: "ലേഖനങ്ങൾ (Blogs)"
+    label_singular: "ലേഖനം (Blog)"
+    folder: "content/blogs"
+    create: true
+    extension: "md"
+    format: "frontmatter"
+    slug: "{{year}}{{month}}{{day}}-{{hour}}{{minute}}{{second}}"
+    summary: "{{title}} — {{author}}"
+    sortable_fields: ["date", "title"]
+    fields:
+      - { label: "തലക്കെട്ട് (Title)", name: "title", widget: "string" }
+      - { label: "എഴുത്തുകാരൻ (Author)", name: "author", widget: "string" }
+      - label: "തീയതി (Date) - ഏറ്റവും പുതിയത് ആദ്യം കാണിക്കും"
+        name: "date"
+        widget: "datetime"
+        format: "YYYY-MM-DD HH:mm"
+        date_format: "DD/MM/YYYY"
+        time_format: "HH:mm"
+      - { label: "ചെറുവിവരണം (Preview - optional)", name: "summary", widget: "text", required: false, hint: "ഒഴിച്ചിട്ടാൽ ലേഖനത്തിന്റെ ആദ്യ ഭാഗം തനിയെ ഉപയോഗിക്കും" }
+      - { label: "ലേഖനം (Article)", name: "body", widget: "markdown" }
+
+  # ---------------- GALLERY, CAMPAIGNS ----------------
+  - name: "pages"
+    label: "ഗാലറി & ക്യാമ്പയിൻ"
+    files:
+      - label: "ഗാലറി ഫോട്ടോകൾ (Gallery)"
+        name: "gallery"
+        file: "content/gallery.json"
+        format: "json"
+        fields:
+          - label: "ഫോട്ടോകൾ (Photos) - പുതിയത് ചേർക്കാൻ 'Add' അമർത്തുക"
+            name: "photos"
+            widget: "list"
+            add_to_top: true
+            summary: "{{fields.caption}}"
+            fields:
+              - { label: "ഫോട്ടോ (Photo)", name: "image", widget: "image" }
+              - { label: "വിവരണം (Description - optional)", name: "caption", widget: "string", required: false }
+
+      - label: "ക്യാമ്പയിൻ പോസ്റ്ററുകൾ - ഹോം പേജ് (Campaign posters)"
+        name: "campaigns"
+        file: "content/campaigns.json"
+        format: "json"
+        fields:
+          - label: "ക്യാമ്പയിനുകൾ (Campaigns) - പുതിയത് ചേർക്കാൻ 'Add' അമർത്തുക"
+            name: "campaigns"
+            widget: "list"
+            add_to_top: false
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "പേര് (Title)", name: "title", widget: "string" }
+              - { label: "പോസ്റ്റർ (Poster) - വീതിയുള്ള 16:9 ചിത്രം", name: "poster", widget: "image" }
+              - { label: "'Know More' ലിങ്ക് (optional)", name: "link", widget: "string", required: false, hint: "ഉദാഹരണം: https://chat.whatsapp.com/... അല്ലെങ്കിൽ ഒഴിച്ചിടുക" }
+              - { label: "അവസാന തീയതി (Last date - optional)", name: "end_date", widget: "datetime", required: false, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, hint: "ഈ തീയതി കഴിഞ്ഞാൽ ഹോമിൽ നിന്ന് മാറി 'Completed' ൽ വരും" }
+              - { label: "builtin", name: "builtin", widget: "hidden", default: false }

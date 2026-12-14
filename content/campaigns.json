@@ -1,0 +1,25 @@
+{
+  "campaigns": [
+    {
+      "title": "Swahwah",
+      "poster": "/assets/uploads/campaign-swahwah.jpg",
+      "link": "swahwah.html",
+      "end_date": "",
+      "builtin": true
+    },
+    {
+      "title": "തണലോരം",
+      "poster": "/assets/uploads/campaign-thanalooram.jpg",
+      "link": "thanalooram.html",
+      "end_date": "2026-12-13",
+      "builtin": true
+    },
+    {
+      "title": "നൂർ മസ്ജിദ്",
+      "poster": "/assets/uploads/campaign-noor-masjid.jpg",
+      "link": "noor-masjid.html",
+      "end_date": "",
+      "builtin": true
+    }
+  ]
+}
