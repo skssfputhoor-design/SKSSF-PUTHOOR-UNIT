@@ -1,0 +1,651 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKSSF Puthoor Unit — Knowledge, Humility, Service</title>
+  <link rel="icon" type="image/png" href="assets/img/flag.png">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#25A9E0',
+        'on-primary': '#0B1F2E',
+        'primary-deep': '#1798D5',
+        'cta': '#3BB54A',
+        'on-cta': '#0B1F2E',
+        'cta-hover': '#1E9A2A',
+        'on-cta-hover': '#1E1E1E',
+        'navy': '#0B1F2E',
+        'on-navy': '#FFFFFF',
+        'navy-muted': '#B8CBD9',
+        'surface': '#FFFFFF',
+        'on-surface': '#0B1F2E',
+        'surface-alt': '#F2F2F2',
+        'on-surface-variant': '#334155',
+        'outline-variant': '#DCE4EA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'logo': ['"Caprasimo"', 'sans-serif'],
+        'display': ['"Noto Sans Malayalam"', 'sans-serif'],
+        'headline': ['"Noto Sans Malayalam"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'logo': ['28px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'display-lg': ['48px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Inter:wght@400;500;600;700&amp;family=Manjari:wght@400;700&amp;family=Noto+Sans+Malayalam:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .font-cooper {
+      font-family: "Cooper Black", "Caprasimo", serif;
+    }
+    .font-manjari {
+      font-family: "Manjari", "Noto Sans Malayalam", sans-serif;
+    }
+    .about-skssf-heading {
+      white-space: nowrap;
+      font-size: clamp(1.25rem, 5vw, 1.625rem);
+      line-height: 1.25;
+      font-weight: 700;
+      text-align: center;
+      max-width: 100%;
+    }
+    @media (min-width: 768px) {
+      .about-skssf-heading {
+        font-size: 2.75rem;
+      }
+    }
+    .about-body-text {
+      font-size: 0.9375rem;
+      line-height: 1.75;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased overflow-x-hidden">
+  <div class="min-h-[884px] flex flex-col overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Navbar -->
+    <header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm border-b border-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-4 h-16 flex items-center justify-between gap-2">
+        <a href="index.html" class="flex items-baseline gap-1.5 shrink-0">
+          <span class="font-cooper text-[22px] text-primary-deep tracking-wide">SKSSF</span>
+          <span class="font-label text-[11px] text-on-surface-variant tracking-wider uppercase">Puthoor Unit</span>
+        </a>
+
+        <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="index.html" class="font-label text-label-lg text-on-surface hover:text-primary-deep transition-colors duration-state-change">Home</a>
+          <a href="about.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary-deep transition-colors duration-state-change">About Us</a>
+          <a href="blogs.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary-deep transition-colors duration-state-change">Blogs</a>
+          <a href="campaigns.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary-deep transition-colors duration-state-change">Campaign</a>
+          <a href="gallery.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary-deep transition-colors duration-state-change">Gallery</a>
+          <a href="committee.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary-deep transition-colors duration-state-change">Committee</a>
+        </nav>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant text-on-surface hover:bg-surface-alt transition-colors">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden lg:hidden bg-surface border-t border-outline-variant px-4 py-3 flex flex-col gap-1 shadow-md">
+        <a href="index.html" class="font-label text-label-lg text-primary-deep bg-primary/10 px-3 py-2.5 rounded-lg">Home</a>
+        <a href="about.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-alt px-3 py-2.5 rounded-lg transition-colors">About Us</a>
+        <a href="campaigns.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-alt px-3 py-2.5 rounded-lg transition-colors">Campaign</a>
+        <a href="gallery.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-alt px-3 py-2.5 rounded-lg transition-colors">Gallery</a>
+        <a href="blogs.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-alt px-3 py-2.5 rounded-lg transition-colors">Blogs</a>
+        <a href="committee.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-alt px-3 py-2.5 rounded-lg transition-colors">Committee</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 min-w-0">
+
+      <!-- 1. Home / Hero Section (Compact Split-Bottom Action Bar) -->
+      <section id="home" class="relative min-h-[580px] bg-navy text-on-navy overflow-hidden flex flex-col justify-between">
+        <img alt="SKSSF Viqaya volunteers saluting at an assembly" src="assets/img/hero-crowd.jpg" alt class="absolute inset-0 w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-gradient-to-b from-navy/40 via-navy/70 to-navy" aria-hidden="true"></div>
+
+        <!-- Middle Layer: Waving SKSSF Flag integrated with hero heading -->
+        <div class="pointer-events-none select-none absolute left-1/2 -ml-[81px] top-[116px] z-10 h-[245px] flex items-start justify-start" aria-hidden="true">
+          <div class="absolute left-6 top-6 w-40 h-40 rounded-full bg-primary/25 blur-2xl"></div>
+          <img src="assets/img/flag.png" alt class="relative h-full w-auto object-contain object-top drop-shadow-2xl opacity-90">
+        </div>
+
+        <!-- Front Layer: Blurred Dark Navy Crowd Silhouette -->
+        <div class="pointer-events-none select-none absolute inset-x-0 bottom-6 z-20 w-full overflow-hidden leading-none" aria-hidden="true">
+          <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-16 block blur-sm opacity-95" preserveAspectRatio="none">
+            <path d="M0 120V78C24 72 42 54 68 58C92 62 104 82 130 76C156 70 166 44 196 46C224 48 238 74 268 72C298 70 314 38 346 42C378 46 392 78 424 74C456 70 470 48 504 52C538 56 552 82 584 78C616 74 630 36 664 40C698 44 714 76 748 72C782 68 798 44 832 48C866 52 880 76 914 70C948 64 964 34 998 38C1032 42 1048 74 1082 70C1116 66 1134 42 1168 46C1202 50 1218 76 1252 72C1286 68 1304 44 1338 48C1372 52 1398 72 1440 64V120H0Z" fill="#0B1F2E"></path>
+          </svg>
+        </div>
+
+        <!-- Centered Headline Stack -->
+        <div class="relative z-30 max-w-[1200px] w-full mx-auto px-4 pt-[120px] pb-4 flex-1 flex flex-col justify-center items-center text-center gap-4">
+          <h1 class="w-full flex justify-center">
+            <img src="assets/img/headline.png" alt="നേരിന്റെ കൊടി പിടിക്കാം" class="w-10/12 max-w-[290px] h-auto object-contain drop-shadow-lg mx-auto">
+          </h1>
+
+          <p class="font-headline text-[13.5px] text-on-navy tracking-wider flex flex-nowrap whitespace-nowrap items-center justify-center gap-3">
+            <span>വിജ്ഞാനം</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-cta inline-block shrink-0" aria-hidden="true"></span>
+            <span>വിനയം</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-cta inline-block shrink-0" aria-hidden="true"></span>
+            <span>സേവനം</span>
+          </p>
+
+          <div class="flex items-baseline justify-center gap-2 pt-0.5">
+            <span class="font-cooper text-lg text-on-navy tracking-wide">SKSSF</span>
+            <span class="font-label text-xs text-navy-muted tracking-widest uppercase">PUTHOOR UNIT</span>
+          </div>
+        </div>
+
+        <!-- Bottom Scroll Down + Wavy Divider -->
+        <div class="relative z-30 w-full flex flex-col items-center">
+          <a href="#about" aria-label="Scroll down to About section" class="mb-2 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-navy/85 border border-navy-muted/30 text-on-navy font-label text-xs hover:border-primary transition-colors duration-state-change">
+            <span>Scroll down</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">keyboard_arrow_down</span>
+          </a>
+
+          <div class="w-full leading-none" aria-hidden="true">
+            <svg viewBox="0 0 1440 72" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-8 block" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="flagWaveHero" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#25A9E0"></stop>
+                  <stop offset="100%" stop-color="#3BB54A"></stop>
+                </linearGradient>
+              </defs>
+              <path d="M0 32C280 72 560 0 880 32C1120 56 1300 40 1440 18V72H0V32Z" fill="url(#flagWaveHero)" fill-opacity="0.45"></path>
+              <path d="M0 44C320 76 640 12 960 44C1180 64 1340 50 1440 30V72H0V44Z" fill="#FFFFFF"></path>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About Us Section (Compact Card-Framed Editorial) -->
+      <section id="about" class="relative bg-surface overflow-hidden py-10">
+        <img src="assets/img/flag.png" alt aria-hidden="true" class="pointer-events-none select-none absolute -right-16 top-1/2 -translate-y-1/2 w-56 opacity-[0.06]">
+        <div class="relative z-10 max-w-[820px] mx-auto px-4">
+          <div class="bg-surface-alt border border-outline-variant rounded-2xl p-4 sm:p-5 flex flex-col items-center text-center gap-3">
+            <div class="flex flex-col items-center gap-2">
+              <span class="font-label text-xs text-on-surface-variant uppercase tracking-widest">ABOUT US</span>
+              <div class="w-10 h-1 rounded-full bg-primary" aria-hidden="true"></div>
+            </div>
+            <h2 class="font-headline about-skssf-heading text-primary-deep w-full">
+              എസ് കെ എസ് എസ് എഫ്
+            </h2>
+            <p class="font-display about-body-text text-on-surface-variant text-left">
+              സമസ്ത കേരള സുന്നി സ്റ്റുഡന്റ്സ് ഫെഡറേഷൻ (<span class="font-cooper text-on-surface">SKSSF</span>) രൂപീകരിക്കപ്പെട്ടത് വിദ്യാർത്ഥികളെയും യുവജനങ്ങളെയും ധാർമ്മികമായും വിദ്യാഭ്യാസപരമായും സാമൂഹികമായും വളർത്തിയെടുക്കുക എന്ന ലക്ഷ്യത്തോടെയാണ്. 1989 ഫെബ്രുവരി 19-ന് കോഴിക്കോട് വെച്ചാണ് സമസ്ത കേരള ജംഇയ്യത്തുൽ ഉലമയുടെ ഈ ഔദ്യോഗിക വിദ്യാർത്ഥി സംഘടന നിലവിൽ വന്നത്.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Wavy Blue-to-Green Divider into Campaigns -->
+      <div class="w-full bg-surface leading-none" aria-hidden="true">
+        <svg viewBox="0 0 1440 56" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-8 block" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="flagWaveMid" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#25A9E0"></stop>
+              <stop offset="100%" stop-color="#3BB54A"></stop>
+            </linearGradient>
+          </defs>
+          <path d="M0 16C360 56 720 0 1080 28C1260 42 1380 30 1440 16V56H0V16Z" fill="url(#flagWaveMid)"></path>
+          <path d="M0 28C360 62 720 12 1080 36C1260 48 1380 38 1440 28V56H0V28Z" fill="#0B1F2E"></path>
+        </svg>
+      </div>
+
+      <!-- 3. Ongoing Campaigns (Single-Card Full-Width Carousel) -->
+      <section id="campaigns" class="bg-navy text-on-navy py-10">
+        <div class="max-w-[1200px] mx-auto px-4">
+          <div class="flex items-center justify-center mb-4">
+            <span class="font-label text-xs text-primary uppercase tracking-widest text-center">ONGOING CAMPAIGNS</span>
+          </div>
+
+          <div id="campaign-slider-track" class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar" style="scrollbar-width: none; -ms-overflow-style: none;" role="region" aria-label="Ongoing Campaigns Slider">
+            <!--CMS:HOME_SLIDES--><!-- Slide 1: Swahwah -->
+            <article class="campaign-slide shrink-0 w-full snap-start snap-always">
+              <h3 class="sr-only">Swahwah</h3>
+              <div class="relative aspect-[16/9] w-full rounded-xl overflow-hidden shadow-lg border border-navy-muted/20 bg-navy">
+                <img loading="lazy" src="assets/img/campaign-swahwah.jpg" alt="Swahwah Campaign" class="w-full h-full object-cover block">
+                <div class="pointer-events-none absolute inset-x-0 bottom-0 h-[40px] bg-gradient-to-t from-black/55 to-transparent" aria-hidden="true"></div>
+                <a href="swahwah.html" class="absolute bottom-[14px] left-1/2 -translate-x-1/2 whitespace-nowrap font-label text-[14px] font-semibold text-white hover:underline decoration-1 underline-offset-4 drop-shadow-sm">
+                  Know More →
+                </a>
+              </div>
+            </article>
+
+            <!-- Slide 2: തണലോരം -->
+            <article  data-ends="2026-12-13T23:59:59+05:30" data-after="remove" class="campaign-slide shrink-0 w-full snap-start snap-always">
+              <h3 class="sr-only">തണലോരം</h3>
+              <div class="relative aspect-[16/9] w-full rounded-xl overflow-hidden shadow-lg border border-navy-muted/20 bg-navy">
+                <img loading="lazy" src="assets/img/campaign-thanalooram.jpg" alt="തണലോരം ഫോട്ടോഗ്രാഫി മത്സരം" class="w-full h-full object-cover block">
+                <div class="pointer-events-none absolute inset-x-0 bottom-0 h-[40px] bg-gradient-to-t from-black/55 to-transparent" aria-hidden="true"></div>
+                <a href="thanalooram.html" class="absolute bottom-[14px] left-1/2 -translate-x-1/2 whitespace-nowrap font-label text-[14px] font-semibold text-white hover:underline decoration-1 underline-offset-4 drop-shadow-sm">
+                  Know More →
+                </a>
+              </div>
+            </article>
+
+            <!-- Slide 3: നൂർ മസ്ജിദ് -->
+            <article class="campaign-slide shrink-0 w-full snap-start snap-always">
+              <h3 class="sr-only">നൂർ മസ്ജിദ്</h3>
+              <div class="relative aspect-[16/9] w-full rounded-xl overflow-hidden shadow-lg border border-navy-muted/20 bg-navy">
+                <img loading="lazy" src="assets/img/campaign-noor-masjid.jpg" alt="നൂർ മസ്ജിദ്" class="w-full h-full object-cover block">
+                <div class="pointer-events-none absolute inset-x-0 bottom-0 h-[40px] bg-gradient-to-t from-black/55 to-transparent" aria-hidden="true"></div>
+                <a href="noor-masjid.html" class="absolute bottom-[14px] left-1/2 -translate-x-1/2 whitespace-nowrap font-label text-[14px] font-semibold text-white hover:underline decoration-1 underline-offset-4 drop-shadow-sm">
+                  Know More →
+                </a>
+              </div>
+            </article><!--/CMS:HOME_SLIDES-->
+          </div>
+
+          <div id="campaign-slider-dots" class="mt-4 flex items-center justify-center gap-2.5" aria-label="Campaign slide indicators"><!--CMS:HOME_DOTS-->
+            <button type="button" aria-label="Go to slide 1" class="w-2.5 h-2.5 rounded-full bg-primary transition-colors"></button>
+            <button type="button" aria-label="Go to slide 2" class="w-2.5 h-2.5 rounded-full bg-navy-muted/40 transition-colors"></button>
+            <button type="button" aria-label="Go to slide 3" class="w-2.5 h-2.5 rounded-full bg-navy-muted/40 transition-colors"></button>
+          <!--/CMS:HOME_DOTS--></div>
+        </div>
+      </section>
+
+      <!-- 4. Gallery Section (2x2 Grid) -->
+      <section id="gallery" class="bg-surface-alt py-10 overflow-hidden">
+        <div class="max-w-[1200px] mx-auto px-4">
+          <div class="flex items-end justify-between gap-2 mb-5">
+            <h2 class="font-headline text-[28px] md:text-[36px] font-bold text-navy leading-tight">GALLERY</h2>
+            <a href="gallery.html" class="font-display text-xs text-on-surface underline decoration-primary decoration-2 underline-offset-4 hover:text-primary-deep shrink-0">VIEW MORE →</a>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 items-stretch">
+            <!--CMS:HOME_GALLERY--><div class="aspect-[4/5] rounded-md overflow-hidden border border-outline-variant bg-surface">
+              <img loading="lazy" src="assets/img/gallery-1.jpg" alt="Congratulations poster for Ustad Rashid Darimi, Istiqama Convener, SKSSF Wayanad District" class="w-full h-full object-cover block">
+            </div>
+            <div class="aspect-[4/5] rounded-md overflow-hidden border border-outline-variant bg-surface">
+              <img loading="lazy" src="assets/img/gallery-2.jpg" alt="Snehadarangal poster honouring Ustad Fazlu Rahman Ghazali, SKSSF Media Wing Wayanad" class="w-full h-full object-cover block">
+            </div>
+            <div class="aspect-[4/5] rounded-md overflow-hidden border border-outline-variant bg-surface">
+              <img loading="lazy" src="assets/img/gallery-3.jpg" alt="Congratulations poster for Rashid Darimi, SKSSF Puthoor Unit" class="w-full h-full object-cover block">
+            </div>
+            <div class="aspect-[4/5] rounded-md overflow-hidden border border-outline-variant bg-surface">
+              <img loading="lazy" src="assets/img/gallery-4.jpg" alt="SKSSF Puthoor Unit office bearers 2027-29 poster" class="w-full h-full object-cover block">
+            </div>
+          <!--/CMS:HOME_GALLERY--></div>
+        </div>
+      </section>
+
+      <!-- 5. Latest Blogs Section (Compact Inline Header + Pill CTA) -->
+      <section id="blogs" class="bg-surface py-10">
+        <div class="max-w-[1200px] mx-auto px-4">
+          <div class="flex items-end justify-between gap-2 mb-5">
+            <h2 class="font-headline text-[28px] md:text-[36px] font-bold text-navy leading-tight">BLOGS</h2>
+            <a href="blogs.html" class="font-display text-xs text-on-surface underline decoration-primary decoration-2 underline-offset-4 hover:text-primary-deep shrink-0">VIEW MORE →</a>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <!--CMS:HOME_BLOGS--><!-- First Blog -->
+            <article class="bg-primary/10 border border-primary/25 rounded-xl shadow-sm p-4 flex flex-col gap-2.5">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <h3 class="font-display text-lg font-bold text-on-surface leading-snug">
+                    എന്റെ ഉമ്മത്തീ...
+                  </h3>
+                  <p class="font-display text-xs text-on-surface-variant mt-0.5">
+                    റാഷിദ് ദാരിമി വാളാട്
+                  </p>
+                </div>
+                <a href="blog-ente-ummathee.html" class="shrink-0 inline-flex items-center justify-center px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-xs transition-colors hover:bg-primary-deep">
+                  Read more →
+                </a>
+              </div>
+              <p class="font-display text-sm text-on-surface-variant leading-relaxed">
+                ആദ്യം കടക്കാമായിരുന്നു സ്വർഗത്തിൽ... എന്നിട്ട് അതിലുള്ളത് മുഴുവൻ വേണ്ടുവോളം ആസ്വദിക്കാമായിരുന്നു...
+              </p>
+            </article>
+
+            <!-- Second Blog -->
+            <article class="bg-surface-alt border border-outline-variant rounded-xl shadow-sm p-4 flex flex-col gap-2.5">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <h3 class="font-display text-base font-bold text-on-surface leading-snug">
+                    യാത്രയിലെ നിസ്കാരം | ജംഉം ഖസ്റും
+                  </h3>
+                  <p class="font-display text-xs text-on-surface-variant mt-0.5">
+                    റാഷിദ് ദാരിമി വാളാട്
+                  </p>
+                </div>
+                <a href="blog-yathrayile-niskaram.html" class="shrink-0 inline-flex items-center justify-center px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-xs transition-colors hover:bg-primary-deep">
+                  Read more →
+                </a>
+              </div>
+              <p class="font-display text-sm text-on-surface-variant leading-relaxed">
+                പ്രായ പൂർത്തി എത്തിയ ഒരു മുസ്ലിമിന് ബോധം നിലനിൽക്കുന്ന കാലത്തോളം ഒഴിച്ച് നിർത്താൻ പറ്റാത്ത ഇബാദത്താണ് നിസ്കാരം.
+              </p>
+            </article><!--/CMS:HOME_BLOGS-->
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Unit Committee Section (Compact Horizontal Profile List) -->
+      <section id="committee" class="bg-surface-alt pt-10 pb-[60px]">
+        <div class="max-w-[1200px] mx-auto px-4 flex flex-col gap-5">
+          <div class="flex items-end justify-between gap-2">
+            <h2 class="font-headline text-[24px] md:text-[36px] font-bold text-navy leading-tight">UNIT COMMITTEE (2027-29)</h2>
+            <a href="committee.html" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-primary text-on-primary font-label text-xs transition-colors hover:bg-primary-deep shrink-0">
+              <span>View Full Committee</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-2.5">
+            <article class="w-full bg-surface border border-outline-variant rounded-xl p-3 flex items-center gap-3.5">
+              <div class="w-16 h-16 shrink-0 rounded-md border border-primary bg-surface-alt overflow-hidden">
+                <img loading="lazy" src="assets/img/committee-president.jpg" alt="Muhammed Riyas M M — President" class="w-full h-full object-cover object-top">
+              </div>
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span class="font-label text-[10px] text-on-surface-variant uppercase tracking-wider">PRESIDENT</span>
+                <h3 class="font-title text-sm font-bold text-on-surface">Muhammed Riyas M M</h3>
+              </div>
+            </article>
+
+            <article class="w-full bg-surface border border-outline-variant rounded-xl p-3 flex items-center gap-3.5">
+              <div class="w-16 h-16 shrink-0 rounded-md border border-primary bg-surface-alt overflow-hidden">
+                <img loading="lazy" src="assets/img/committee-general-secretary.jpg" alt="Musthafa Rahmani — General Secretary" class="w-full h-full object-cover object-top">
+              </div>
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span class="font-label text-[10px] text-on-surface-variant uppercase tracking-wider">GENERAL SECRETARY</span>
+                <h3 class="font-title text-sm font-bold text-on-surface">Musthafa Rahmani</h3>
+              </div>
+            </article>
+
+            <article class="w-full bg-surface border border-outline-variant rounded-xl p-3 flex items-center gap-3.5">
+              <div class="w-16 h-16 shrink-0 rounded-md border border-primary bg-surface-alt overflow-hidden">
+                <img loading="lazy" src="assets/img/committee-treasurer.jpg" alt="Muhammed Rinshad V S — Treasurer" class="w-full h-full object-cover object-top">
+              </div>
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span class="font-label text-[10px] text-on-surface-variant uppercase tracking-wider">TREASURER</span>
+                <h3 class="font-title text-sm font-bold text-on-surface">Muhammed Rinshad V S</h3>
+              </div>
+            </article>
+
+            <article class="w-full bg-surface border border-outline-variant rounded-xl p-3 flex items-center gap-3.5">
+              <div class="w-16 h-16 shrink-0 rounded-md border border-primary bg-surface-alt overflow-hidden">
+                <img loading="lazy" src="assets/img/committee-working-secretary.jpg" alt="Hafiz Muhammed C — Working Secretary" class="w-full h-full object-cover object-top">
+              </div>
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span class="font-label text-[10px] text-on-surface-variant uppercase tracking-wider">WORKING SECRETARY</span>
+                <h3 class="font-title text-sm font-bold text-on-surface">Hafiz Muhammed C</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. Footer Section -->
+    <footer class="relative bg-navy text-on-navy overflow-hidden">
+      <div class="h-1.5 w-full bg-gradient-to-r from-primary to-cta" aria-hidden="true"></div>
+
+      <div class="max-w-[1200px] mx-auto px-4 pt-5 pb-4">
+        <!-- Top Row: Wordmark left, 3 round social icons right -->
+        <div class="flex items-center justify-between gap-3 pb-4">
+          <div class="flex items-baseline gap-2 min-w-0">
+            <span class="font-cooper text-xl text-on-navy tracking-wide">SKSSF</span>
+            <span class="font-label text-[10px] text-navy-muted tracking-[0.2em] uppercase">PUTHOOR UNIT</span>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <a href="https://www.facebook.com/share/14qeUVXMGFG/" aria-label="Facebook" class="w-8 h-8 rounded-full border border-navy-muted/30 flex items-center justify-center text-on-navy hover:border-primary hover:text-primary transition-colors" target="_blank" rel="noopener">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.5-1.5h1.7V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2V11H7.6v3h2.7v8h3.2z"></path></svg>
+            </a>
+            <a href="https://www.instagram.com/skssf313" aria-label="Instagram" class="w-8 h-8 rounded-full border border-navy-muted/30 flex items-center justify-center text-on-navy hover:border-primary hover:text-primary transition-colors" target="_blank" rel="noopener">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm8.4 2H7.8A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-2.6a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"></path></svg>
+            </a>
+            <a href="https://chat.whatsapp.com/K37Csf9py5oCoVAjDlQ9Ne?s=cl&amp;p=a&amp;mlu=4&amp;ilr=4&amp;iam=2" aria-label="WhatsApp" class="w-8 h-8 rounded-full border border-navy-muted/30 flex items-center justify-center text-on-navy hover:border-cta hover:text-cta transition-colors" target="_blank" rel="noopener">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4s-.5-1.3-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.2.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1s-.2-.2-.5-.3z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Collapsible Sections on Mobile, Side-by-Side Open on Desktop -->
+        <div class="border-t border-navy-muted/20 md:border-t-0 md:grid md:grid-cols-2 md:gap-8 md:pt-2 md:pb-4">
+          <!-- QUICK LINKS -->
+          <div class="border-b border-navy-muted/20 md:border-b-0">
+            <button type="button" data-footer-toggle="footer-links-panel" aria-expanded="false" aria-controls="footer-links-panel" class="w-full flex items-center justify-between py-3 text-left md:py-0 md:pb-2.5 md:pointer-events-none">
+              <span class="font-label text-xs font-bold tracking-wider uppercase text-on-navy">QUICK LINKS</span>
+              <span class="material-symbols-outlined text-base text-navy-muted transition-transform duration-200 md:hidden" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="footer-links-panel" class="hidden md:block pb-3 md:pb-0">
+              <div class="flex flex-col gap-1.5">
+                <a href="index.html" class="font-body text-xs text-navy-muted hover:text-on-navy">Home</a>
+                <a href="about.html" class="font-body text-xs text-navy-muted hover:text-on-navy">About Us</a>
+                <a href="blogs.html" class="font-body text-xs text-navy-muted hover:text-on-navy">Blogs</a>
+                <a href="campaigns.html" class="font-body text-xs text-navy-muted hover:text-on-navy">Campaigns</a>
+                <a href="gallery.html" class="font-body text-xs text-navy-muted hover:text-on-navy">Gallery</a>
+                <a href="committee.html" class="font-body text-xs text-navy-muted hover:text-on-navy">Committee</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- ADDRESS -->
+          <div class="border-b border-navy-muted/20 md:border-b-0">
+            <button type="button" data-footer-toggle="footer-address-panel" aria-expanded="false" aria-controls="footer-address-panel" class="w-full flex items-center justify-between py-3 text-left md:py-0 md:pb-2.5 md:pointer-events-none">
+              <span class="font-label text-xs font-bold tracking-wider uppercase text-on-navy">ADDRESS</span>
+              <span class="material-symbols-outlined text-base text-navy-muted transition-transform duration-200 md:hidden" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="footer-address-panel" class="hidden md:block pb-3 md:pb-0">
+              <div class="font-body text-xs text-navy-muted flex flex-col gap-0.5 leading-relaxed">
+                <span>SKSSF PUTHOOR UNIT</span>
+                <span>VALAD POST</span>
+                <span>THALAPPUZHA ZONE</span>
+                <span>WAYANAD DIST</span>
+                <span class="tabular-nums">670 644 (PIN)</span>
+                <a href="mailto:skssfputhoor@gmail.com" class="inline-flex items-center gap-1.5 mt-1.5 text-navy-muted hover:text-on-navy">
+                  <span class="material-symbols-outlined text-sm text-primary" aria-hidden="true">mail</span>
+                  <span>skssfputhoor@gmail.com</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Line -->
+        <div class="pt-4 text-center">
+          <span class="font-label text-[11px] text-navy-muted">© 2026 SKSSF Puthoor Unit</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('mobile-menu-btn');
+      const icon = document.getElementById('mobile-menu-icon');
+      const nav = document.getElementById('mobile-nav');
+      if (btn && nav) {
+        btn.addEventListener('click', () => {
+          const isOpen = !nav.classList.contains('hidden');
+          nav.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', String(!isOpen));
+          if (icon) icon.textContent = isOpen ? 'menu' : 'close';
+        });
+        nav.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            nav.classList.add('hidden');
+            btn.setAttribute('aria-expanded', 'false');
+            if (icon) icon.textContent = 'menu';
+          });
+        });
+      }
+    })();
+
+
+    (function () {
+  /* Moves finished campaigns automatically once their end date has passed. */
+  document.querySelectorAll('[data-ends]').forEach(function (el) {
+    var end = new Date(el.getAttribute('data-ends')).getTime();
+    if (isNaN(end) || Date.now() <= end) return;
+    var a = el.getAttribute('data-after') || '';
+    if (a === 'remove') { if (el.parentNode) el.parentNode.removeChild(el); }
+    else if (a === 'badge') { el.textContent = 'Completed'; el.className = el.className.replace('bg-cta', 'bg-navy').replace('text-on-cta', 'text-on-navy'); }
+    else if (a.indexOf('text:') === 0) { el.textContent = a.slice(5); }
+    else if (a.indexOf('move:') === 0) {
+      var t = document.getElementById(a.slice(5));
+      if (!t) return;
+      if (!t.getAttribute('data-filled')) {
+        t.innerHTML = '';
+        t.className = 'campaign-panel grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-stretch';
+        t.setAttribute('data-filled', '1');
+      }
+      t.appendChild(el);
+    }
+  });
+})();
+
+  (function () {
+      const track = document.getElementById('campaign-slider-track');
+      const dotsWrap = document.getElementById('campaign-slider-dots');
+      if (!track || !dotsWrap) return;
+      const slides = Array.from(track.querySelectorAll('.campaign-slide'));
+      if (!slides.length) return;
+      let currentIndex = 0;
+
+      function renderDots() {
+        dotsWrap.innerHTML = '';
+        slides.forEach((_, idx) => {
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.setAttribute('aria-label', 'Go to slide ' + (idx + 1));
+          dot.className = 'w-2.5 h-2.5 rounded-full transition-colors ' + (idx === currentIndex ? 'bg-primary' : 'bg-navy-muted/40');
+          dot.addEventListener('click', () => {
+            const slide = slides[idx];
+            if (slide) {
+              track.scrollTo({ left: slide.offsetLeft, behavior: 'smooth' });
+              updateActiveDot(idx);
+            }
+          });
+          dotsWrap.appendChild(dot);
+        });
+      }
+
+      function updateActiveDot(idx) {
+        currentIndex = idx;
+        dotsWrap.querySelectorAll('button').forEach((dot, i) => {
+          dot.classList.toggle('bg-primary', i === currentIndex);
+          dot.classList.toggle('bg-navy-muted/40', i !== currentIndex);
+        });
+      }
+
+      let scrollTimer;
+      track.addEventListener('scroll', () => {
+        clearTimeout(scrollTimer);
+        scrollTimer = setTimeout(() => {
+          const scrollLeft = track.scrollLeft;
+          let closest = 0;
+          let minDist = Infinity;
+          slides.forEach((slide, i) => {
+            const dist = Math.abs(slide.offsetLeft - scrollLeft);
+            if (dist < minDist) {
+              minDist = dist;
+              closest = i;
+            }
+          });
+          if (closest !== currentIndex) updateActiveDot(closest);
+        }, 60);
+      });
+
+      renderDots();
+    })();
+
+    (function () {
+      document.querySelectorAll('[data-footer-toggle]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (window.innerWidth >= 768) return;
+          const targetId = btn.getAttribute('data-footer-toggle');
+          const panel = targetId ? document.getElementById(targetId) : null;
+          if (!panel) return;
+          const isOpen = !panel.classList.contains('hidden');
+          panel.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', String(!isOpen));
+          const chevron = btn.querySelector('.material-symbols-outlined');
+          if (chevron) chevron.classList.toggle('rotate-180', !isOpen);
+        });
+      });
+    })();
+  </script>
+
+<script>
+(function () {
+  var u = encodeURIComponent(location.href);
+  document.querySelectorAll('a[href^="https://www.facebook.com/sharer/sharer.php"]').forEach(function (a) { a.href = 'https://www.facebook.com/sharer/sharer.php?u=' + u; });
+  document.querySelectorAll('a[href^="https://wa.me/?text="]').forEach(function (a) { a.href = a.getAttribute('href') + '%20' + u; });
+  var target = new Date('2026-12-13T23:59:59+05:30').getTime();
+  document.querySelectorAll('span,div,p').forEach(function (el) {
+    if (el.children.length === 0 && /^\s*\d+\s+days?\s+left\s*$/i.test(el.textContent)) {
+      var d = Math.ceil((target - Date.now()) / 864e5);
+      el.textContent = d > 0 ? d + (d === 1 ? ' day left' : ' days left') : 'Closed';
+    }
+  });
+})();
+</script>
+</body></html>
