@@ -1,14 +1,14 @@
 # ---------------------------------------------------------------
 # SKSSF Puthoor Unit - admin panel settings (Decap CMS)
-# CHANGE the two lines marked  <<< CHANGE  before using the admin.
+# Settings are ready. Do not change repo / branch unless the repository is renamed.
 # ---------------------------------------------------------------
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/YOUR-REPOSITORY-NAME   # <<< CHANGE  (example: skssfputhoor/website)
+  repo: skssfputhoor-design/SKSSF-PUTHOOR-UNIT
   branch: main
 
-site_url: https://YOUR-SITE.netlify.app             # <<< CHANGE  (your website address)
-display_url: https://YOUR-SITE.netlify.app          # <<< CHANGE  (same address)
+site_url: https://skssf-puthoor-unit.netlify.app
+display_url: https://skssf-puthoor-unit.netlify.app
 
 media_folder: "site/assets/uploads"
 public_folder: "/assets/uploads"
