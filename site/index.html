@@ -162,25 +162,27 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <main class="flex-1 min-w-0">
 
       <!-- 1. Home / Hero Section (Compact Split-Bottom Action Bar) -->
-      <section id="home" class="relative min-h-[580px] bg-navy text-on-navy overflow-hidden flex flex-col justify-between">
-        <img alt="SKSSF Viqaya volunteers saluting at an assembly" src="assets/img/hero-crowd.jpg" alt class="absolute inset-0 w-full h-full object-cover object-center">
-        <div class="absolute inset-0 bg-gradient-to-b from-navy/40 via-navy/70 to-navy" aria-hidden="true"></div>
+      <section id="home" class="relative min-h-[580px] md:min-h-0 md:aspect-[2658/984] md:max-h-[780px] bg-navy text-on-navy overflow-hidden flex flex-col justify-between">
+  <!-- Desktop hero: ready-made banner (hidden on phones) -->
+  <img src="assets/img/hero-desktop.jpg" alt="" aria-hidden="true" loading="lazy" class="hidden md:block absolute inset-0 w-full h-full object-cover object-center">
+        <img alt="SKSSF Viqaya volunteers saluting at an assembly" src="assets/img/hero-crowd.jpg" class="md:hidden absolute inset-0 w-full h-full object-cover object-center">
+        <div class="md:hidden absolute inset-0 bg-gradient-to-b from-navy/40 via-navy/70 to-navy" aria-hidden="true"></div>
 
         <!-- Middle Layer: Waving SKSSF Flag integrated with hero heading -->
-        <div class="pointer-events-none select-none absolute left-1/2 -ml-[81px] top-[116px] z-10 h-[245px] flex items-start justify-start" aria-hidden="true">
+        <div class="md:hidden pointer-events-none select-none absolute left-1/2 -ml-[81px] top-[116px] z-10 h-[245px] flex items-start justify-start" aria-hidden="true">
           <div class="absolute left-6 top-6 w-40 h-40 rounded-full bg-primary/25 blur-2xl"></div>
           <img src="assets/img/flag.png" alt class="relative h-full w-auto object-contain object-top drop-shadow-2xl opacity-90">
         </div>
 
         <!-- Front Layer: Blurred Dark Navy Crowd Silhouette -->
-        <div class="pointer-events-none select-none absolute inset-x-0 bottom-6 z-20 w-full overflow-hidden leading-none" aria-hidden="true">
+        <div class="md:hidden pointer-events-none select-none absolute inset-x-0 bottom-6 z-20 w-full overflow-hidden leading-none" aria-hidden="true">
           <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-16 block blur-sm opacity-95" preserveAspectRatio="none">
             <path d="M0 120V78C24 72 42 54 68 58C92 62 104 82 130 76C156 70 166 44 196 46C224 48 238 74 268 72C298 70 314 38 346 42C378 46 392 78 424 74C456 70 470 48 504 52C538 56 552 82 584 78C616 74 630 36 664 40C698 44 714 76 748 72C782 68 798 44 832 48C866 52 880 76 914 70C948 64 964 34 998 38C1032 42 1048 74 1082 70C1116 66 1134 42 1168 46C1202 50 1218 76 1252 72C1286 68 1304 44 1338 48C1372 52 1398 72 1440 64V120H0Z" fill="#0B1F2E"></path>
           </svg>
         </div>
 
         <!-- Centered Headline Stack -->
-        <div class="relative z-30 max-w-[1200px] w-full mx-auto px-4 pt-[120px] pb-4 flex-1 flex flex-col justify-center items-center text-center gap-4">
+        <div class="relative z-30 max-w-[1200px] w-full mx-auto px-4 pt-[120px] pb-4 flex-1 flex flex-col justify-center items-center text-center gap-4 md:sr-only">
           <h1 class="w-full flex justify-center">
             <img src="assets/img/headline.png" alt="നേരിന്റെ കൊടി പിടിക്കാം" class="w-10/12 max-w-[290px] h-auto object-contain drop-shadow-lg mx-auto">
           </h1>
@@ -200,8 +202,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <!-- Bottom Scroll Down + Wavy Divider -->
-        <div class="relative z-30 w-full flex flex-col items-center">
-          <a href="#about" aria-label="Scroll down to About section" class="mb-2 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-navy/85 border border-navy-muted/30 text-on-navy font-label text-xs hover:border-primary transition-colors duration-state-change">
+        <div class="relative z-30 w-full flex flex-col items-center mt-auto">
+          <a href="#about" aria-label="Scroll down to About section" class="md:hidden mb-2 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-navy/85 border border-navy-muted/30 text-on-navy font-label text-xs hover:border-primary transition-colors duration-state-change">
             <span>Scroll down</span>
             <span class="material-symbols-outlined text-base" aria-hidden="true">keyboard_arrow_down</span>
           </a>
