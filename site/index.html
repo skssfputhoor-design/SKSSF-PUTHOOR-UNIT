@@ -203,7 +203,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <!-- Bottom Scroll Down + Wavy Divider -->
         <div class="relative z-30 w-full flex flex-col items-center mt-auto">
-          <a href="#about" aria-label="Scroll down to About section" class="md:hidden mb-2 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-navy/85 border border-navy-muted/30 text-on-navy font-label text-xs hover:border-primary transition-colors duration-state-change">
+          <a href="#campaigns" aria-label="Scroll down to Ongoing Campaigns" class="md:hidden mb-2 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-navy/85 border border-navy-muted/30 text-on-navy font-label text-xs hover:border-primary transition-colors duration-state-change">
             <span>Scroll down</span>
             <span class="material-symbols-outlined text-base" aria-hidden="true">keyboard_arrow_down</span>
           </a>
@@ -217,44 +217,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </linearGradient>
               </defs>
               <path d="M0 32C280 72 560 0 880 32C1120 56 1300 40 1440 18V72H0V32Z" fill="url(#flagWaveHero)" fill-opacity="0.45"></path>
-              <path d="M0 44C320 76 640 12 960 44C1180 64 1340 50 1440 30V72H0V44Z" fill="#FFFFFF"></path>
+              <path d="M0 44C320 76 640 12 960 44C1180 64 1340 50 1440 30V72H0V44Z" fill="#0B1F2E"></path>
             </svg>
           </div>
         </div>
       </section>
-
-      <!-- 2. About Us Section (Compact Card-Framed Editorial) -->
-      <section id="about" class="relative bg-surface overflow-hidden py-10">
-        <img src="assets/img/flag.png" alt aria-hidden="true" class="pointer-events-none select-none absolute -right-16 top-1/2 -translate-y-1/2 w-56 opacity-[0.06]">
-        <div class="relative z-10 max-w-[820px] mx-auto px-4">
-          <div class="bg-surface-alt border border-outline-variant rounded-2xl p-4 sm:p-5 flex flex-col items-center text-center gap-3">
-            <div class="flex flex-col items-center gap-2">
-              <span class="font-label text-xs text-on-surface-variant uppercase tracking-widest">ABOUT US</span>
-              <div class="w-10 h-1 rounded-full bg-primary" aria-hidden="true"></div>
-            </div>
-            <h2 class="font-headline about-skssf-heading text-primary-deep w-full">
-              എസ് കെ എസ് എസ് എഫ്
-            </h2>
-            <p class="font-display about-body-text text-on-surface-variant text-left">
-              സമസ്ത കേരള സുന്നി സ്റ്റുഡന്റ്സ് ഫെഡറേഷൻ (<span class="font-cooper text-on-surface">SKSSF</span>) രൂപീകരിക്കപ്പെട്ടത് വിദ്യാർത്ഥികളെയും യുവജനങ്ങളെയും ധാർമ്മികമായും വിദ്യാഭ്യാസപരമായും സാമൂഹികമായും വളർത്തിയെടുക്കുക എന്ന ലക്ഷ്യത്തോടെയാണ്. 1989 ഫെബ്രുവരി 19-ന് കോഴിക്കോട് വെച്ചാണ് സമസ്ത കേരള ജംഇയ്യത്തുൽ ഉലമയുടെ ഈ ഔദ്യോഗിക വിദ്യാർത്ഥി സംഘടന നിലവിൽ വന്നത്.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Wavy Blue-to-Green Divider into Campaigns -->
-      <div class="w-full bg-surface leading-none" aria-hidden="true">
-        <svg viewBox="0 0 1440 56" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-8 block" preserveAspectRatio="none">
-          <defs>
-            <linearGradient id="flagWaveMid" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#25A9E0"></stop>
-              <stop offset="100%" stop-color="#3BB54A"></stop>
-            </linearGradient>
-          </defs>
-          <path d="M0 16C360 56 720 0 1080 28C1260 42 1380 30 1440 16V56H0V16Z" fill="url(#flagWaveMid)"></path>
-          <path d="M0 28C360 62 720 12 1080 36C1260 48 1380 38 1440 28V56H0V28Z" fill="#0B1F2E"></path>
-        </svg>
-      </div>
 
       <!-- 3. Ongoing Campaigns (Single-Card Full-Width Carousel) -->
       <section id="campaigns" class="bg-navy text-on-navy py-10">
@@ -306,6 +273,39 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <button type="button" aria-label="Go to slide 2" class="w-2.5 h-2.5 rounded-full bg-navy-muted/40 transition-colors"></button>
             <button type="button" aria-label="Go to slide 3" class="w-2.5 h-2.5 rounded-full bg-navy-muted/40 transition-colors"></button>
           <!--/CMS:HOME_DOTS--></div>
+        </div>
+      </section>
+
+      <!-- Wavy Blue-to-Green Divider: navy campaigns into About -->
+      <div class="w-full bg-navy leading-none" aria-hidden="true">
+        <svg viewBox="0 0 1440 72" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-8 block" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="flagWaveAbout" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#25A9E0"></stop>
+              <stop offset="100%" stop-color="#3BB54A"></stop>
+            </linearGradient>
+          </defs>
+          <path d="M0 32C280 72 560 0 880 32C1120 56 1300 40 1440 18V72H0V32Z" fill="url(#flagWaveAbout)" fill-opacity="0.45"></path>
+          <path d="M0 44C320 76 640 12 960 44C1180 64 1340 50 1440 30V72H0V44Z" fill="#FFFFFF"></path>
+        </svg>
+      </div>
+
+      <!-- 2. About Us Section (Compact Card-Framed Editorial) -->
+      <section id="about" class="relative bg-surface overflow-hidden py-10">
+        <img src="assets/img/flag.png" alt aria-hidden="true" class="pointer-events-none select-none absolute -right-16 top-1/2 -translate-y-1/2 w-56 opacity-[0.06]">
+        <div class="relative z-10 max-w-[820px] mx-auto px-4">
+          <div class="bg-surface-alt border border-outline-variant rounded-2xl p-4 sm:p-5 flex flex-col items-center text-center gap-3">
+            <div class="flex flex-col items-center gap-2">
+              <span class="font-label text-xs text-on-surface-variant uppercase tracking-widest">ABOUT US</span>
+              <div class="w-10 h-1 rounded-full bg-primary" aria-hidden="true"></div>
+            </div>
+            <h2 class="font-headline about-skssf-heading text-primary-deep w-full">
+              എസ് കെ എസ് എസ് എഫ്
+            </h2>
+            <p class="font-display about-body-text text-on-surface-variant text-left">
+              സമസ്ത കേരള സുന്നി സ്റ്റുഡന്റ്സ് ഫെഡറേഷൻ (<span class="font-cooper text-on-surface">SKSSF</span>) രൂപീകരിക്കപ്പെട്ടത് വിദ്യാർത്ഥികളെയും യുവജനങ്ങളെയും ധാർമ്മികമായും വിദ്യാഭ്യാസപരമായും സാമൂഹികമായും വളർത്തിയെടുക്കുക എന്ന ലക്ഷ്യത്തോടെയാണ്. 1989 ഫെബ്രുവരി 19-ന് കോഴിക്കോട് വെച്ചാണ് സമസ്ത കേരള ജംഇയ്യത്തുൽ ഉലമയുടെ ഈ ഔദ്യോഗിക വിദ്യാർത്ഥി സംഘടന നിലവിൽ വന്നത്.
+            </p>
+          </div>
         </div>
       </section>
 
