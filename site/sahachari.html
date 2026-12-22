@@ -1,0 +1,677 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKSSF Puthoor Unit — Sahachari</title>
+  <link rel="icon" type="image/png" href="assets/img/flag.png">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#25A9E0',
+        'on-primary': '#0B1F2E',
+        'primary-deep': '#1798D5',
+        'cta': '#3BB54A',
+        'on-cta': '#0B1F2E',
+        'cta-hover': '#1E9A2A',
+        'on-cta-hover': '#1E1E1E',
+        'navy': '#0B1F2E',
+        'on-navy': '#FFFFFF',
+        'navy-muted': '#B8CBD9',
+        'surface': '#FFFFFF',
+        'on-surface': '#0B1F2E',
+        'surface-alt': '#F2F2F2',
+        'on-surface-variant': '#334155',
+        'outline-variant': '#DCE4EA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'logo': ['"Caprasimo"', 'sans-serif'],
+        'display': ['"Noto Sans Malayalam"', 'sans-serif'],
+        'headline': ['"Noto Sans Malayalam"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'logo': ['28px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'display-lg': ['48px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Inter:wght@400;500;600;700&amp;family=Manjari:wght@400;700&amp;family=Noto+Sans+Malayalam:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .font-cooper {
+      font-family: "Cooper Black", "Caprasimo", serif;
+    }
+    .font-malayalam {
+      font-family: "Noto Sans Malayalam", sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased overflow-x-hidden">
+  <div class="min-h-[884px] flex flex-col overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Mobile Navbar -->
+    <header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm border-b border-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-4 h-16 flex items-center justify-between gap-2">
+        <a href="index.html" class="flex items-baseline gap-1.5 shrink-0">
+          <span class="font-cooper text-[22px] text-primary-deep tracking-wide">SKSSF</span>
+          <span class="font-label text-[11px] text-on-surface-variant tracking-wider uppercase">Puthoor Unit</span>
+        </a>
+
+        <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="index.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary-deep transition-colors">Home</a>
+          <a href="about.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary-deep transition-colors">About Us</a>
+          <a href="blogs.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary-deep transition-colors">Blogs</a>
+          <a href="campaigns.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary-deep transition-colors">Campaign</a>
+          <a href="gallery.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary-deep transition-colors">Gallery</a>
+          <a href="committee.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary-deep transition-colors">Committee</a>
+          <a href="#sahachari-top" aria-current="page" class="font-label text-label-lg text-on-surface underline underline-offset-4">Sahachari</a>
+        </nav>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant text-on-surface hover:bg-surface-alt transition-colors">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden lg:hidden bg-surface border-t border-outline-variant px-4 py-3 flex flex-col gap-1 shadow-md">
+        <a href="index.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-alt px-3 py-2.5 rounded-lg transition-colors">Home</a>
+        <a href="about.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-alt px-3 py-2.5 rounded-lg transition-colors">About Us</a>
+        <a href="campaigns.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-alt px-3 py-2.5 rounded-lg transition-colors">Campaign</a>
+        <a href="gallery.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-alt px-3 py-2.5 rounded-lg transition-colors">Gallery</a>
+        <a href="blogs.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-alt px-3 py-2.5 rounded-lg transition-colors">Blogs</a>
+        <a href="committee.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-alt px-3 py-2.5 rounded-lg transition-colors">Committee</a>
+        <a href="#sahachari-top" aria-current="page" class="font-label text-label-lg text-primary-deep bg-primary/10 px-3 py-2.5 rounded-lg">Sahachari</a>
+      </nav>
+    </header>
+
+    <main id="sahachari-top" class="flex-1 min-w-0">
+
+      <!-- Full-Width Yellow Sahachari Banner -->
+      <section class="relative w-full bg-surface-alt overflow-hidden">
+        <img src="assets/img/sahachari-banner.jpg" alt="SKSSF Sahachari Relief Cell — കരുണയുടെ നോട്ടം കനിവിന്റെ സന്ദേശം" class="w-full h-auto object-contain block">
+        <svg viewBox="0 0 1000 432" fill="none" xmlns="http://www.w3.org/2000/svg" class="pointer-events-none select-none absolute inset-0 w-full h-full block" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="sahachariRibbonExtMob" x1="0" y1="405" x2="220" y2="320" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#00B5FF"></stop>
+              <stop offset="55%" stop-color="#0AD0FF"></stop>
+              <stop offset="100%" stop-color="#3FE0FF" stop-opacity="0"></stop>
+            </linearGradient>
+          </defs>
+          <!-- Complete the sky-blue ribbon smoothly to the left edge -->
+          <path d="M0 404C65 384 125 352 195 326L215 344C140 376 72 406 0 426V404Z" fill="url(#sahachariRibbonExtMob)"></path>
+          <!-- Seamless #F2F2F2 transition below the wave/ribbon -->
+          <path d="M0 425C72 405 150 360 250 332C370 298 505 314 655 350C795 384 912 398 1000 374V432H0V425Z" fill="#F2F2F2"></path>
+        </svg>
+      </section>
+
+      <!-- 2. Apply for Medical Assistance & Document Upload -->
+      <section id="apply-assistance" class="bg-surface-alt pt-1 pb-8 px-4">
+        <div class="max-w-[820px] mx-auto flex flex-col gap-5">
+          <!-- Two Assistance Types Switcher -->
+          <div class="grid grid-cols-2 gap-2 p-1 rounded-xl bg-surface border border-outline-variant shadow-sm" role="navigation" aria-label="Sahachari Assistance Types">
+            <a href="#apply-assistance" class="inline-flex items-center justify-center gap-1.5 px-2.5 py-2 rounded-lg bg-navy text-on-navy font-label text-[11px] font-semibold text-center">
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">payments</span>
+              <span>Financial Assistance</span>
+            </a>
+            <a href="#medical-equipment-assistance" class="inline-flex items-center justify-center gap-1.5 px-2.5 py-2 rounded-lg text-on-surface-variant hover:bg-surface-alt font-label text-[11px] font-semibold text-center transition-colors">
+              <span class="material-symbols-outlined text-sm text-cta" aria-hidden="true">medical_services</span>
+              <span>Medical Equipment</span>
+            </a>
+          </div>
+
+          <div class="text-center flex flex-col items-center gap-1.5">
+            <span class="font-label text-[11px] text-on-surface-variant uppercase tracking-widest">PATIENT ASSISTANCE FORM</span>
+            <h2 class="font-title text-[22px] leading-snug text-on-surface">
+              Apply for Medical Assistance
+            </h2>
+            <p class="font-malayalam text-base font-bold text-navy">
+              സഹായത്തിനായി അപേക്ഷിക്കുക
+            </p>
+            <p class="font-malayalam text-[14px] text-on-surface-variant leading-relaxed">
+              സാമ്പത്തികമായി പ്രയാസം അനുഭവിക്കുന്ന അർഹരായ രോഗികൾക്ക് സഹചാരി മുഖേന സഹായത്തിനായി അപേക്ഷിക്കാം.
+            </p>
+          </div>
+
+          <form id="sahachari-application-form" data-assistance-type="financial" data-endpoint novalidate class="bg-surface border border-outline-variant rounded-xl p-4 flex flex-col gap-4">
+            <input type="hidden" name="assistanceType" value="financial">
+
+            <div class="flex flex-col gap-1">
+              <label for="applicant-name" class="font-label text-xs font-semibold text-on-surface">
+                Name <span class="text-red-700">*</span>
+              </label>
+              <input id="applicant-name" name="applicantName" type="text" required placeholder="Full name of applicant" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-sm px-3 py-2 focus:border-primary focus:ring-primary">
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <label for="phone-number" class="font-label text-xs font-semibold text-on-surface">
+                Phone Number <span class="text-red-700">*</span>
+              </label>
+              <input id="phone-number" name="phoneNumber" type="tel" inputmode="tel" autocomplete="tel" pattern="^\+?[0-9\s\-()]{7,20}$" required placeholder="Enter your mobile number" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-sm px-3 py-2 focus:border-primary focus:ring-primary">
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <label for="house-name" class="font-label text-xs font-semibold text-on-surface">
+                House Name / <span class="font-malayalam">വീട്ടുപേര്</span> <span class="text-red-700">*</span>
+              </label>
+              <input id="house-name" name="houseName" type="text" required placeholder="Enter house name" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-sm px-3 py-2 focus:border-primary focus:ring-primary">
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <label for="disease-details" class="font-label text-xs font-semibold text-on-surface">
+                Disease Details / <span class="font-malayalam">രോഗവിവരം</span> <span class="text-red-700">*</span>
+              </label>
+              <textarea id="disease-details" name="diseaseDetails" rows="4" required placeholder="Describe medical condition, treatment, hospital, and financial assistance needed..." class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-sm px-3 py-2 focus:border-primary focus:ring-primary"></textarea>
+            </div>
+
+            <div class="rounded-lg bg-navy/5 border border-outline-variant px-3 py-2.5 flex items-start gap-2">
+              <span class="material-symbols-outlined text-navy text-base shrink-0 mt-0.5" aria-hidden="true">lock</span>
+              <p class="font-body text-[11px] text-on-surface-variant leading-relaxed">
+            Your details are not stored on this website. The button opens WhatsApp with your application already written. We receive it only after you press <strong>Send</strong> in WhatsApp. If any documents are needed, our team will contact you by phone or WhatsApp.
+            <span class="block font-malayalam mt-1">ഈ വെബ്സൈറ്റിൽ നിങ്ങളുടെ വിവരങ്ങൾ സൂക്ഷിക്കുന്നില്ല. ബട്ടൺ അമർത്തുമ്പോൾ അപേക്ഷ എഴുതിയ നിലയിൽ WhatsApp തുറക്കും. WhatsApp ൽ <strong>Send</strong> അമർത്തിയാൽ മാത്രമേ അപേക്ഷ ഞങ്ങൾക്ക് ലഭിക്കൂ. രേഖകൾ ആവശ്യമെങ്കിൽ ഞങ്ങൾ ഫോണിലൂടെയോ WhatsApp വഴിയോ ബന്ധപ്പെടും.</span>
+          </p>
+            </div>
+
+            <div id="form-error" class="hidden rounded-md bg-red-50 border border-red-200 px-3 py-2.5 text-xs font-body text-red-800" role="alert"></div>
+            <div id="form-success" class="hidden rounded-md bg-cta/15 border border-cta px-3 py-3 text-xs font-body font-medium text-on-surface flex items-start gap-2" role="status" aria-live="polite">
+              <span class="material-symbols-outlined text-cta text-base shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <div class="flex flex-col gap-1">
+                <span>WhatsApp has been opened with your application. Please press <strong>Send</strong> in WhatsApp. We receive your application only after you do.</span>
+            <span class="font-malayalam text-[12px] text-navy">നിങ്ങളുടെ അപേക്ഷ എഴുതിയ നിലയിൽ WhatsApp തുറന്നിട്ടുണ്ട്. WhatsApp ൽ <strong>Send</strong> അമർത്തുക. Send അമർത്തിയാൽ മാത്രമേ അപേക്ഷ ഞങ്ങൾക്ക് ലഭിക്കൂ.</span>
+              </div>
+            </div>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-cta text-on-cta font-label text-sm font-semibold shadow-sm">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">send</span>
+              <span>SEND VIA WHATSAPP</span>
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- 3. Medical Equipment Assistance Section -->
+      <section id="medical-equipment-assistance" class="bg-surface border-t border-outline-variant py-8 px-4">
+        <div class="max-w-[820px] mx-auto flex flex-col gap-5">
+          <div class="text-center flex flex-col items-center gap-1.5">
+            <span class="font-label text-[11px] text-on-surface-variant uppercase tracking-widest">EQUIPMENT ASSISTANCE FORM</span>
+            <h2 class="font-title text-[22px] leading-snug text-on-surface">
+              Medical Equipment Assistance
+            </h2>
+            <p class="font-malayalam text-base font-bold text-navy">
+              മെഡിക്കൽ ഉപകരണങ്ങൾക്കായുള്ള സഹായം
+            </p>
+            <p class="font-malayalam text-[14px] text-on-surface-variant leading-relaxed">
+              രോഗികൾക്ക് ആവശ്യമായ മെഡിക്കൽ ഉപകരണങ്ങൾ സഹചാരി മുഖേന ലഭ്യമാക്കുന്നതിനായി അപേക്ഷിക്കാം.
+            </p>
+          </div>
+
+          <form id="sahachari-equipment-form" data-assistance-type="equipment" data-endpoint novalidate class="bg-surface-alt border border-outline-variant rounded-xl p-4 flex flex-col gap-4">
+            <input type="hidden" name="assistanceType" value="equipment">
+
+            <div class="flex flex-col gap-1">
+              <label for="equip-patient-name" class="font-label text-xs font-semibold text-on-surface">
+                Patient Name <span class="text-red-700">*</span>
+              </label>
+              <input id="equip-patient-name" name="patientName" type="text" required placeholder="Full name of patient" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-sm px-3 py-2 focus:border-primary focus:ring-primary">
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <label for="equip-house-name" class="font-label text-xs font-semibold text-on-surface">
+                House Name / <span class="font-malayalam">വീട്ടുപേര്</span> <span class="text-red-700">*</span>
+              </label>
+              <input id="equip-house-name" name="houseName" type="text" required placeholder="Enter house name" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-sm px-3 py-2 focus:border-primary focus:ring-primary">
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <label for="equip-phone-number" class="font-label text-xs font-semibold text-on-surface">
+                Phone Number <span class="text-red-700">*</span>
+              </label>
+              <input id="equip-phone-number" name="phoneNumber" type="tel" inputmode="numeric" autocomplete="tel" maxlength="14" required placeholder="Enter 10-digit Indian mobile number" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-sm px-3 py-2 focus:border-primary focus:ring-primary">
+              <span class="font-body text-[11px] text-on-surface-variant">Indian 10-digit mobile number (e.g., 9876543210).</span>
+            </div>
+
+            <!-- Needed Medical Equipment (Multi-Select Cards) -->
+            <div class="flex flex-col gap-2">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-label text-xs font-semibold text-on-surface">
+                  Needed Medical Equipment <span class="text-red-700">*</span>
+                </span>
+                <span class="font-body text-[11px] text-on-surface-variant">
+                  Select one or more medical equipment items needed.
+                </span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-2.5">
+                <label class="cursor-pointer block">
+                  <input type="checkbox" name="equipment[]" value="Wheelchair" class="peer sr-only">
+                  <span class="flex items-center gap-2 rounded-lg border border-outline-variant bg-surface p-2.5 transition-all peer-checked:border-cta peer-checked:bg-cta/10 peer-checked:ring-1 peer-checked:ring-cta">
+                    <span class="w-8 h-8 rounded-md bg-navy/5 text-navy flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">accessible</span>
+                    </span>
+                    <span class="font-label text-xs font-semibold text-on-surface leading-tight">Wheelchair</span>
+                  </span>
+                </label>
+
+                <label class="cursor-pointer block">
+                  <input type="checkbox" name="equipment[]" value="Walker" class="peer sr-only">
+                  <span class="flex items-center gap-2 rounded-lg border border-outline-variant bg-surface p-2.5 transition-all peer-checked:border-cta peer-checked:bg-cta/10 peer-checked:ring-1 peer-checked:ring-cta">
+                    <span class="w-8 h-8 rounded-md bg-navy/5 text-navy flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">elderly</span>
+                    </span>
+                    <span class="font-label text-xs font-semibold text-on-surface leading-tight">Walker</span>
+                  </span>
+                </label>
+
+                <label class="cursor-pointer block">
+                  <input type="checkbox" name="equipment[]" value="Hospital Bed" class="peer sr-only">
+                  <span class="flex items-center gap-2 rounded-lg border border-outline-variant bg-surface p-2.5 transition-all peer-checked:border-cta peer-checked:bg-cta/10 peer-checked:ring-1 peer-checked:ring-cta">
+                    <span class="w-8 h-8 rounded-md bg-navy/5 text-navy flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">bed</span>
+                    </span>
+                    <span class="font-label text-xs font-semibold text-on-surface leading-tight">Hospital Bed</span>
+                  </span>
+                </label>
+
+                <label class="cursor-pointer block">
+                  <input type="checkbox" name="equipment[]" value="Air Bed" class="peer sr-only">
+                  <span class="flex items-center gap-2 rounded-lg border border-outline-variant bg-surface p-2.5 transition-all peer-checked:border-cta peer-checked:bg-cta/10 peer-checked:ring-1 peer-checked:ring-cta">
+                    <span class="w-8 h-8 rounded-md bg-navy/5 text-navy flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">air</span>
+                    </span>
+                    <span class="font-label text-xs font-semibold text-on-surface leading-tight">Air Bed</span>
+                  </span>
+                </label>
+
+                <label class="cursor-pointer block">
+                  <input type="checkbox" name="equipment[]" value="Nebulizer" class="peer sr-only">
+                  <span class="flex items-center gap-2 rounded-lg border border-outline-variant bg-surface p-2.5 transition-all peer-checked:border-cta peer-checked:bg-cta/10 peer-checked:ring-1 peer-checked:ring-cta">
+                    <span class="w-8 h-8 rounded-md bg-navy/5 text-navy flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">pulmonology</span>
+                    </span>
+                    <span class="font-label text-xs font-semibold text-on-surface leading-tight">Nebulizer</span>
+                  </span>
+                </label>
+
+                <label class="cursor-pointer block">
+                  <input type="checkbox" name="equipment[]" value="Water Bed" class="peer sr-only">
+                  <span class="flex items-center gap-2 rounded-lg border border-outline-variant bg-surface p-2.5 transition-all peer-checked:border-cta peer-checked:bg-cta/10 peer-checked:ring-1 peer-checked:ring-cta">
+                    <span class="w-8 h-8 rounded-md bg-navy/5 text-navy flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">water_drop</span>
+                    </span>
+                    <span class="font-label text-xs font-semibold text-on-surface leading-tight">Water Bed</span>
+                  </span>
+                </label>
+
+                <label class="cursor-pointer block">
+                  <input type="checkbox" name="equipment[]" value="Commode Chair" class="peer sr-only">
+                  <span class="flex items-center gap-2 rounded-lg border border-outline-variant bg-surface p-2.5 transition-all peer-checked:border-cta peer-checked:bg-cta/10 peer-checked:ring-1 peer-checked:ring-cta">
+                    <span class="w-8 h-8 rounded-md bg-navy/5 text-navy flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">chair_alt</span>
+                    </span>
+                    <span class="font-label text-xs font-semibold text-on-surface leading-tight">Commode Chair</span>
+                  </span>
+                </label>
+
+                <label class="cursor-pointer block">
+                  <input id="equip-other-checkbox" type="checkbox" name="equipment[]" value="Other Equipment" class="peer sr-only">
+                  <span class="flex items-center gap-2 rounded-lg border border-outline-variant bg-surface p-2.5 transition-all peer-checked:border-cta peer-checked:bg-cta/10 peer-checked:ring-1 peer-checked:ring-cta">
+                    <span class="w-8 h-8 rounded-md bg-navy/5 text-navy flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">medical_services</span>
+                    </span>
+                    <span class="font-label text-xs font-semibold text-on-surface leading-tight">Other Equipment</span>
+                  </span>
+                </label>
+              </div>
+
+              <div id="other-equipment-wrapper" class="hidden flex flex-col gap-1 pt-1">
+                <label for="other-equipment-name" class="font-label text-xs font-semibold text-on-surface">
+                  Specify Other Equipment Name <span class="text-red-700">*</span>
+                </label>
+                <input id="other-equipment-name" name="otherEquipmentName" type="text" placeholder="Enter the medical equipment name" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-sm px-3 py-2 focus:border-primary focus:ring-primary">
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <label for="equip-disease-condition" class="font-label text-xs font-semibold text-on-surface">
+                Disease / Medical Condition <span class="text-red-700">*</span>
+              </label>
+              <textarea id="equip-disease-condition" name="diseaseCondition" rows="3" required placeholder="Describe patient&#39;s disease or medical condition..." class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-sm px-3 py-2 focus:border-primary focus:ring-primary"></textarea>
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <label for="equip-reason" class="font-label text-xs font-semibold text-on-surface">
+                Reason for requesting assistance <span class="text-red-700">*</span>
+              </label>
+              <textarea id="equip-reason" name="equipmentReason" rows="3" required placeholder="Explain why the requested equipment is needed..." class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-sm px-3 py-2 focus:border-primary focus:ring-primary"></textarea>
+            </div>
+
+            <div class="rounded-lg bg-navy/5 border border-outline-variant px-3 py-2.5 flex items-start gap-2">
+              <span class="material-symbols-outlined text-navy text-base shrink-0 mt-0.5" aria-hidden="true">lock</span>
+              <p class="font-body text-[11px] text-on-surface-variant leading-relaxed">
+                Equipment requests are stored separately from financial assistance applications, accessible only to authorized Sahachari Admin members, and never displayed publicly.
+              </p>
+            </div>
+
+            <div class="rounded-lg bg-navy/5 border border-outline-variant px-3 py-2.5 flex items-start gap-2">
+            <span class="material-symbols-outlined text-navy text-base shrink-0 mt-0.5" aria-hidden="true">lock</span>
+            <p class="font-body text-[11px] text-on-surface-variant leading-relaxed">
+            Your details are not stored on this website. The button opens WhatsApp with your application already written. We receive it only after you press <strong>Send</strong> in WhatsApp. If any documents are needed, our team will contact you by phone or WhatsApp.
+            <span class="block font-malayalam mt-1">ഈ വെബ്സൈറ്റിൽ നിങ്ങളുടെ വിവരങ്ങൾ സൂക്ഷിക്കുന്നില്ല. ബട്ടൺ അമർത്തുമ്പോൾ അപേക്ഷ എഴുതിയ നിലയിൽ WhatsApp തുറക്കും. WhatsApp ൽ <strong>Send</strong> അമർത്തിയാൽ മാത്രമേ അപേക്ഷ ഞങ്ങൾക്ക് ലഭിക്കൂ. രേഖകൾ ആവശ്യമെങ്കിൽ ഞങ്ങൾ ഫോണിലൂടെയോ WhatsApp വഴിയോ ബന്ധപ്പെടും.</span>
+          </p>
+          </div>
+          <div id="equip-form-error" class="hidden rounded-md bg-red-50 border border-red-200 px-3 py-2.5 text-xs font-body text-red-800" role="alert"></div>
+            <div id="equip-form-success" class="hidden rounded-md bg-cta/15 border border-cta px-3 py-3 text-xs font-body font-medium text-on-surface flex items-start gap-2" role="status" aria-live="polite">
+              <span class="material-symbols-outlined text-cta text-base shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <div class="flex flex-col gap-1">
+                <span>WhatsApp has been opened with your application. Please press <strong>Send</strong> in WhatsApp. We receive your application only after you do.</span>
+            <span class="font-malayalam text-[12px] text-navy">നിങ്ങളുടെ അപേക്ഷ എഴുതിയ നിലയിൽ WhatsApp തുറന്നിട്ടുണ്ട്. WhatsApp ൽ <strong>Send</strong> അമർത്തുക. Send അമർത്തിയാൽ മാത്രമേ അപേക്ഷ ഞങ്ങൾക്ക് ലഭിക്കൂ.</span>
+              </div>
+            </div>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-cta text-on-cta font-label text-sm font-semibold shadow-sm">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">medical_services</span>
+              <span>SEND VIA WHATSAPP</span>
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- 4. Full-Width Green Bottom CTA Bar -->
+      <section class="relative bg-cta text-on-cta overflow-hidden py-7 px-4">
+        <div class="max-w-[820px] mx-auto flex flex-col items-start gap-3">
+          <div class="flex flex-col gap-1">
+            <h2 class="font-title text-[22px] leading-snug text-on-cta">
+              Help Someone in Need
+            </h2>
+            <p class="font-body text-xs text-on-cta leading-relaxed">
+              Every contribution brings comfort and medical care to families in need through Sahachari.
+            </p>
+          </div>
+          <a href="https://skssfsahachari.com/" target="_blank" rel="noopener noreferrer" data-sahachari-donate data-payment-url="https://skssfsahachari.com/" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-navy text-on-navy font-label text-xs font-semibold">
+            Donate for Sahachari
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Compact Mobile Footer -->
+    <footer class="relative bg-navy text-on-navy overflow-hidden">
+      <div class="h-1.5 w-full bg-gradient-to-r from-primary to-cta" aria-hidden="true"></div>
+
+      <div class="max-w-[1200px] mx-auto px-4 pt-5 pb-4">
+        <div class="flex items-center justify-between gap-3 pb-4">
+          <div class="flex items-baseline gap-2 min-w-0">
+            <span class="font-cooper text-xl text-on-navy tracking-wide">SKSSF</span>
+            <span class="font-label text-[10px] text-navy-muted tracking-widest uppercase">PUTHOOR UNIT</span>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <a href="https://www.facebook.com/share/14qeUVXMGFG/" aria-label="Facebook" class="w-8 h-8 rounded-full border border-navy-muted/30 flex items-center justify-center text-on-navy hover:border-primary hover:text-primary transition-colors" target="_blank" rel="noopener">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.5-1.5h1.7V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2V11H7.6v3h2.7v8h3.2z"></path></svg>
+            </a>
+            <a href="https://www.instagram.com/skssf313" aria-label="Instagram" class="w-8 h-8 rounded-full border border-navy-muted/30 flex items-center justify-center text-on-navy hover:border-primary hover:text-primary transition-colors" target="_blank" rel="noopener">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm8.4 2H7.8A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-2.6a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"></path></svg>
+            </a>
+            <a href="https://chat.whatsapp.com/K37Csf9py5oCoVAjDlQ9Ne?s=cl&amp;p=a&amp;mlu=4&amp;ilr=4&amp;iam=2" aria-label="WhatsApp" class="w-8 h-8 rounded-full border border-navy-muted/30 flex items-center justify-center text-on-navy hover:border-cta hover:text-cta transition-colors" target="_blank" rel="noopener">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4s-.5-1.3-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.2.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1s-.2-.2-.5-.3z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="border-t border-navy-muted/20 md:border-t-0 md:grid md:grid-cols-2 md:gap-8 md:pt-2 md:pb-4">
+          <div class="border-b border-navy-muted/20 md:border-b-0">
+            <button type="button" data-footer-toggle="footer-links-panel" aria-expanded="false" aria-controls="footer-links-panel" class="w-full flex items-center justify-between py-3 text-left md:py-0 md:pb-2.5 md:pointer-events-none">
+              <span class="font-label text-xs font-bold tracking-wider uppercase text-on-navy">QUICK LINKS</span>
+              <span class="material-symbols-outlined text-base text-navy-muted transition-transform duration-200 md:hidden" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="footer-links-panel" class="hidden md:block pb-3 md:pb-0">
+              <div class="flex flex-col gap-1.5">
+                <a href="index.html" class="font-body text-xs text-navy-muted hover:text-on-navy">Home</a>
+                <a href="about.html" class="font-body text-xs text-navy-muted hover:text-on-navy">About Us</a>
+                <a href="blogs.html" class="font-body text-xs text-navy-muted hover:text-on-navy">Blogs</a>
+                <a href="campaigns.html" class="font-body text-xs text-navy-muted hover:text-on-navy">Campaigns</a>
+                <a href="gallery.html" class="font-body text-xs text-navy-muted hover:text-on-navy">Gallery</a>
+                <a href="committee.html" class="font-body text-xs text-navy-muted hover:text-on-navy">Committee</a>
+                <a href="#sahachari-top" class="font-body text-xs text-navy-muted hover:text-on-navy">Sahachari</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="border-b border-navy-muted/20 md:border-b-0">
+            <button type="button" data-footer-toggle="footer-address-panel" aria-expanded="false" aria-controls="footer-address-panel" class="w-full flex items-center justify-between py-3 text-left md:py-0 md:pb-2.5 md:pointer-events-none">
+              <span class="font-label text-xs font-bold tracking-wider uppercase text-on-navy">ADDRESS</span>
+              <span class="material-symbols-outlined text-base text-navy-muted transition-transform duration-200 md:hidden" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="footer-address-panel" class="hidden md:block pb-3 md:pb-0">
+              <div class="font-body text-xs text-navy-muted flex flex-col gap-0.5 leading-relaxed">
+                <span>SKSSF PUTHOOR UNIT</span>
+                <span>VALAD POST</span>
+                <span>THALAPPUZHA ZONE</span>
+                <span>WAYANAD DIST</span>
+                <span class="tabular-nums">670 644 (PIN)</span>
+                <a href="mailto:skssfputhoor@gmail.com" class="inline-flex items-center gap-1.5 mt-1.5 text-navy-muted hover:text-on-navy">
+                  <span class="material-symbols-outlined text-sm text-primary" aria-hidden="true">mail</span>
+                  <span>skssfputhoor@gmail.com</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-4 text-center">
+          <span class="font-label text-[11px] text-navy-muted">© 2026 SKSSF Puthoor Unit</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+
+    (function () {
+      const SAHACHARI_PAYMENT_URL = 'https://skssfsahachari.com/';
+
+      const btn = document.getElementById('mobile-menu-btn');
+      const icon = document.getElementById('mobile-menu-icon');
+      const nav = document.getElementById('mobile-nav');
+      if (btn && nav) {
+        btn.addEventListener('click', () => {
+          const isOpen = !nav.classList.contains('hidden');
+          nav.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', String(!isOpen));
+          if (icon) icon.textContent = isOpen ? 'menu' : 'close';
+        });
+        nav.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            nav.classList.add('hidden');
+            btn.setAttribute('aria-expanded', 'false');
+            if (icon) icon.textContent = 'menu';
+          });
+        });
+      }
+
+      document.querySelectorAll('[data-footer-toggle]').forEach((toggleBtn) => {
+        toggleBtn.addEventListener('click', () => {
+          if (window.innerWidth >= 768) return;
+          const targetId = toggleBtn.getAttribute('data-footer-toggle');
+          const panel = targetId ? document.getElementById(targetId) : null;
+          if (!panel) return;
+          const isOpen = !panel.classList.contains('hidden');
+          panel.classList.toggle('hidden');
+          toggleBtn.setAttribute('aria-expanded', String(!isOpen));
+          const chevron = toggleBtn.querySelector('.material-symbols-outlined');
+          if (chevron) chevron.classList.toggle('rotate-180', !isOpen);
+        });
+      });
+
+      const copyFeedback = document.getElementById('copy-feedback');
+      document.querySelectorAll('[data-copy]').forEach((copyBtn) => {
+        copyBtn.addEventListener('click', () => {
+          const val = copyBtn.getAttribute('data-copy');
+          if (!val || !navigator.clipboard) return;
+          navigator.clipboard.writeText(val).then(() => {
+            if (copyFeedback) {
+              copyFeedback.textContent = 'Copied ' + val;
+              copyFeedback.classList.remove('hidden');
+              setTimeout(() => copyFeedback.classList.add('hidden'), 2500);
+            }
+          });
+        });
+      });
+
+      const donateUrlNotice = document.getElementById('donate-url-notice');
+      document.querySelectorAll('[data-sahachari-donate]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          const attrUrl = el.getAttribute('data-payment-url') || SAHACHARI_PAYMENT_URL;
+          if (attrUrl && attrUrl.trim() !== '') {
+            e.preventDefault();
+            window.open(attrUrl.trim(), '_blank', 'noopener,noreferrer');
+          } else if (donateUrlNotice) {
+            donateUrlNotice.classList.remove('hidden');
+          }
+        });
+      });
+
+  // ---------------------------------------------------------------
+  // WhatsApp number that receives the applications (country code, no + or spaces).
+  // To change it later, edit only this line.
+  const WA_NUMBER = '97466215206';
+  // ---------------------------------------------------------------
+  const FOOT = '\n\n(SKSSF പുത്തൂർ യൂണിറ്റ് വെബ്സൈറ്റ് വഴി)';
+
+  function openWhatsApp(text) {
+    const url = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text);
+    const a = document.createElement('a');
+    a.href = url; a.target = '_blank'; a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+  function val(f, name) { const el = f.elements[name]; return el ? el.value.trim() : ''; }
+  function showError(box, msg) { if (box) { box.textContent = msg; box.classList.remove('hidden'); } }
+  function resetBoxes(err, ok) { if (err) { err.classList.add('hidden'); err.textContent = ''; } if (ok) ok.classList.add('hidden'); }
+
+  const form = document.getElementById('sahachari-application-form');
+  const errorBox = document.getElementById('form-error');
+  const successBox = document.getElementById('form-success');
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      resetBoxes(errorBox, successBox);
+      const name = val(form, 'applicantName');
+      const phone = val(form, 'phoneNumber');
+      const house = val(form, 'houseName');
+      const disease = val(form, 'diseaseDetails');
+      if (!name || !phone || !house || !disease) { showError(errorBox, 'Please fill in Name, Phone Number, House Name, and Disease Details.'); return; }
+      const phoneDigits = phone.replace(/\D/g, '');
+      if (!/^\+?[0-9\s\-()]{7,20}$/.test(phone) || phoneDigits.length < 7 || phoneDigits.length > 15) {
+        showError(errorBox, 'Please enter a valid Phone Number (country code allowed, 7–15 digits).'); return;
+      }
+      const msg = '*സഹചാരി - സാമ്പത്തിക / ചികിത്സാ സഹായ അപേക്ഷ*\n\n' +
+        'പേര്: ' + name + '\nഫോൺ: ' + phone + '\nവീട്ടുപേര്: ' + house + '\nരോഗവിവരം: ' + disease + FOOT;
+      openWhatsApp(msg);
+      if (successBox) { successBox.classList.remove('hidden'); if (successBox.scrollIntoView) successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
+    });
+  }
+
+  const equipForm = document.getElementById('sahachari-equipment-form');
+  const equipErrorBox = document.getElementById('equip-form-error');
+  const equipSuccessBox = document.getElementById('equip-form-success');
+  const otherEquipCheckbox = document.getElementById('equip-other-checkbox');
+  const otherEquipWrapper = document.getElementById('other-equipment-wrapper');
+  const otherEquipInput = document.getElementById('other-equipment-name');
+  function syncOtherEquipmentField() {
+    if (!otherEquipCheckbox || !otherEquipWrapper || !otherEquipInput) return;
+    if (otherEquipCheckbox.checked) { otherEquipWrapper.classList.remove('hidden'); otherEquipInput.required = true; }
+    else { otherEquipWrapper.classList.add('hidden'); otherEquipInput.required = false; otherEquipInput.value = ''; }
+  }
+  if (otherEquipCheckbox) { otherEquipCheckbox.addEventListener('change', syncOtherEquipmentField); syncOtherEquipmentField(); }
+  if (equipForm) {
+    equipForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      resetBoxes(equipErrorBox, equipSuccessBox);
+      const patientName = val(equipForm, 'patientName');
+      const houseName = val(equipForm, 'houseName');
+      const phoneRaw = val(equipForm, 'phoneNumber');
+      const diseaseCondition = val(equipForm, 'diseaseCondition');
+      const equipmentReason = val(equipForm, 'equipmentReason');
+      const selected = Array.from(equipForm.querySelectorAll('input[name="equipment[]"]:checked')).map((cb) => cb.value);
+      const otherName = otherEquipInput ? otherEquipInput.value.trim() : '';
+      if (!patientName || !houseName || !phoneRaw || !diseaseCondition || !equipmentReason) {
+        showError(equipErrorBox, 'Please fill in Patient Name, House Name, Phone Number, Disease / Medical Condition, and Reason for requesting assistance.'); return;
+      }
+      if (selected.length === 0) { showError(equipErrorBox, 'Please select at least one equipment.'); return; }
+      if (selected.includes('Other Equipment') && !otherName) { showError(equipErrorBox, 'Please enter the name of the other equipment.'); return; }
+      let p = phoneRaw.replace(/[\s\-()]/g, '');
+      if (p.startsWith('+91')) p = p.slice(3);
+      else if (p.length === 12 && p.startsWith('91')) p = p.slice(2);
+      else if (p.length === 11 && p.startsWith('0')) p = p.slice(1);
+      if (!/^[6-9]\d{9}$/.test(p)) { showError(equipErrorBox, 'Please enter a valid 10-digit Indian mobile number (starting with 6–9).'); return; }
+      const items = selected.map((v) => (v === 'Other Equipment' ? 'Other: ' + otherName : v)).join(', ');
+      const msg = '*സഹചാരി - മെഡിക്കൽ ഉപകരണ സഹായ അപേക്ഷ*\n\n' +
+        'രോഗിയുടെ പേര്: ' + patientName + '\nവീട്ടുപേര്: ' + houseName + '\nഫോൺ: ' + phoneRaw +
+        '\nആവശ്യമായ ഉപകരണം: ' + items + '\nരോഗം / അവസ്ഥ: ' + diseaseCondition + '\nആവശ്യപ്പെടുന്നതിനുള്ള കാരണം: ' + equipmentReason + FOOT;
+      openWhatsApp(msg);
+      if (equipSuccessBox) { equipSuccessBox.classList.remove('hidden'); if (equipSuccessBox.scrollIntoView) equipSuccessBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
+    });
+  }
+})();
+  </script>
+
+
+</body></html>
