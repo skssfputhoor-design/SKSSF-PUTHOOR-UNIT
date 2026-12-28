@@ -45,11 +45,11 @@ globalThis.tailwind.config = {
       },
       fontFamily: {
         'logo': ['"Caprasimo"', 'sans-serif'],
-        'display': ['"Noto Sans Malayalam"', 'sans-serif'],
-        'headline': ['"Noto Sans Malayalam"', 'sans-serif'],
-        'title': ['"Inter"', 'sans-serif'],
-        'body': ['"Inter"', 'sans-serif'],
-        'label': ['"Inter"', 'sans-serif'],
+        'display': ['\"Anek Malayalam\"', 'sans-serif'],
+        'headline': ['\"Anek Malayalam\"', 'sans-serif'],
+        'title': ['\"Inter\"', '\"Anek Malayalam\"', 'sans-serif'],
+        'body': ['\"Inter\"', '\"Anek Malayalam\"', 'sans-serif'],
+        'label': ['\"Inter\"', '\"Anek Malayalam\"', 'sans-serif'],
       },
       fontSize: {
         'logo': ['28px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
@@ -79,7 +79,7 @@ globalThis.tailwind.config = {
 };
 if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
-  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Inter:wght@400;500;600;700&amp;family=Manjari:wght@400;700&amp;family=Noto+Sans+Malayalam:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Inter:wght@400;500;600;700&amp;family=Anek+Malayalam:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
     .material-symbols-outlined {
@@ -97,7 +97,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       font-family: "Cooper Black", "Caprasimo", serif;
     }
     .font-manjari {
-      font-family: "Manjari", "Noto Sans Malayalam", sans-serif;
+      font-family: "Anek Malayalam", sans-serif;
     }
     .about-skssf-heading {
       white-space: nowrap;
@@ -119,7 +119,24 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
+  
+    /* ---- Desktop hero (768px and wider): same composition as the phone, scaled up, full screen ---- */
+    .hero-headline-wrap { display: contents; }
+    .hero-flag-desk { display: none; }
+    @media (min-width: 768px) {
+      #home { --hw: min(46vw, 620px); }
+      #home .hero-stack { padding-top: calc(var(--hw) * 0.34); gap: clamp(18px, 2.4vw, 34px); }
+      .hero-headline-wrap { display: block; position: relative; width: var(--hw); }
+      .hero-headline-wrap .hero-headline-img { width: 100%; max-width: none; }
+      .hero-flag-desk { display: block; position: absolute; left: 31%; top: calc(var(--hw) * -0.30); height: calc(var(--hw) * 0.82); width: auto; pointer-events: none; user-select: none; opacity: .92; filter: drop-shadow(0 18px 24px rgba(0,0,0,.35)); z-index: 1; }
+      .hero-headline-wrap h1 { position: relative; z-index: 2; }
+      #home .hero-words { font-size: clamp(20px, 2.1vw, 32px); gap: clamp(14px, 1.6vw, 26px); }
+      #home .hero-words > span[aria-hidden] { width: clamp(9px, .9vw, 14px); height: clamp(9px, .9vw, 14px); }
+      #home .hero-unit .font-cooper { font-size: clamp(24px, 2vw, 38px); }
+      #home .hero-unit .font-label { font-size: clamp(20px, 1.8vw, 34px); color: #fff; font-weight: 700; letter-spacing: .02em; }
+    }
   </style>
+<style>body{font-family:"Inter","Anek Malayalam",system-ui,sans-serif}</style>
 </head>
 <body class="bg-surface text-on-surface font-body antialiased overflow-x-hidden">
   <div class="min-h-[884px] flex flex-col overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
@@ -164,32 +181,33 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <main class="flex-1 min-w-0">
 
       <!-- 1. Home / Hero Section (Compact Split-Bottom Action Bar) -->
-      <section id="home" class="relative min-h-[580px] md:min-h-0 md:aspect-[2658/984] md:max-h-[780px] bg-navy text-on-navy overflow-hidden flex flex-col justify-between">
-  <!-- Desktop hero: ready-made banner (hidden on phones) -->
-  <img src="assets/img/hero-desktop.jpg" alt="" aria-hidden="true" loading="lazy" class="hidden md:block absolute inset-0 w-full h-full object-cover object-center">
-        <img alt="SKSSF Viqaya volunteers saluting at an assembly" src="assets/img/hero-crowd.jpg" class="md:hidden absolute inset-0 w-full h-full object-cover object-center">
-        <div class="md:hidden absolute inset-0 bg-gradient-to-b from-navy/40 via-navy/70 to-navy" aria-hidden="true"></div>
+      <section id="home" class="relative min-h-[580px] md:min-h-[max(640px,calc(100svh-65px))] bg-navy text-on-navy overflow-hidden flex flex-col justify-between">
+        <img alt="SKSSF Viqaya volunteers saluting at an assembly" src="assets/img/hero-crowd.jpg" class="absolute inset-0 w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-gradient-to-b from-navy/40 via-navy/70 to-navy" aria-hidden="true"></div>
 
         <!-- Middle Layer: Waving SKSSF Flag integrated with hero heading -->
-        <div class="md:hidden pointer-events-none select-none absolute left-1/2 -ml-[81px] top-[116px] z-10 h-[245px] flex items-start justify-start" aria-hidden="true">
+        <div data-flag-rise="60" class="md:hidden pointer-events-none select-none absolute left-1/2 -ml-[81px] top-[116px] z-10 h-[245px] flex items-start justify-start will-change-transform" aria-hidden="true">
           <div class="absolute left-6 top-6 w-40 h-40 rounded-full bg-primary/25 blur-2xl"></div>
           <img src="assets/img/flag.png" alt class="relative h-full w-auto object-contain object-top drop-shadow-2xl opacity-90">
         </div>
 
         <!-- Front Layer: Blurred Dark Navy Crowd Silhouette -->
-        <div class="md:hidden pointer-events-none select-none absolute inset-x-0 bottom-6 z-20 w-full overflow-hidden leading-none" aria-hidden="true">
+        <div class="pointer-events-none select-none absolute inset-x-0 bottom-6 z-20 w-full overflow-hidden leading-none" aria-hidden="true">
           <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-16 block blur-sm opacity-95" preserveAspectRatio="none">
             <path d="M0 120V78C24 72 42 54 68 58C92 62 104 82 130 76C156 70 166 44 196 46C224 48 238 74 268 72C298 70 314 38 346 42C378 46 392 78 424 74C456 70 470 48 504 52C538 56 552 82 584 78C616 74 630 36 664 40C698 44 714 76 748 72C782 68 798 44 832 48C866 52 880 76 914 70C948 64 964 34 998 38C1032 42 1048 74 1082 70C1116 66 1134 42 1168 46C1202 50 1218 76 1252 72C1286 68 1304 44 1338 48C1372 52 1398 72 1440 64V120H0Z" fill="#0B1F2E"></path>
           </svg>
         </div>
 
         <!-- Centered Headline Stack -->
-        <div class="relative z-30 max-w-[1200px] w-full mx-auto px-4 pt-[120px] pb-4 flex-1 flex flex-col justify-center items-center text-center gap-4 md:sr-only">
+        <div class="relative z-30 max-w-[1200px] w-full mx-auto px-4 pt-[120px] pb-4 flex-1 flex flex-col justify-center items-center text-center gap-4 hero-stack">
+          <div class="hero-headline-wrap">
           <h1 class="w-full flex justify-center">
-            <img src="assets/img/headline.png" alt="നേരിന്റെ കൊടി പിടിക്കാം" class="w-10/12 max-w-[290px] h-auto object-contain drop-shadow-lg mx-auto">
+            <img src="assets/img/headline.png" alt="നേരിന്റെ കൊടി പിടിക്കാം" class="hero-headline-img w-10/12 max-w-[290px] h-auto object-contain drop-shadow-lg mx-auto">
           </h1>
+          <img data-flag-rise="110" src="assets/img/flag.png" alt="" aria-hidden="true" class="hero-flag-desk will-change-transform">
+        </div>
 
-          <p class="font-headline text-[13.5px] text-on-navy tracking-wider flex flex-nowrap whitespace-nowrap items-center justify-center gap-3">
+          <p class="hero-words font-headline text-[13.5px] text-on-navy tracking-wider flex flex-nowrap whitespace-nowrap items-center justify-center gap-3">
             <span>വിജ്ഞാനം</span>
             <span class="w-1.5 h-1.5 rounded-full bg-cta inline-block shrink-0" aria-hidden="true"></span>
             <span>വിനയം</span>
@@ -197,7 +215,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <span>സേവനം</span>
           </p>
 
-          <div class="flex items-baseline justify-center gap-2 pt-0.5">
+          <div class="hero-unit flex items-baseline justify-center gap-2 pt-0.5">
             <span class="font-cooper text-lg text-on-navy tracking-wide">SKSSF</span>
             <span class="font-label text-xs text-navy-muted tracking-widest uppercase">PUTHOOR UNIT</span>
           </div>
@@ -205,7 +223,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <!-- Bottom Scroll Down + Wavy Divider -->
         <div class="relative z-30 w-full flex flex-col items-center mt-auto">
-          <a href="#campaigns" aria-label="Scroll down to Ongoing Campaigns" class="md:hidden mb-2 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-navy/85 border border-navy-muted/30 text-on-navy font-label text-xs hover:border-primary transition-colors duration-state-change">
+          <a href="#campaigns" aria-label="Scroll down to Ongoing Campaigns" class="mb-2 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-navy/85 border border-navy-muted/30 text-on-navy font-label text-xs hover:border-primary transition-colors duration-state-change">
             <span>Scroll down</span>
             <span class="material-symbols-outlined text-base" aria-hidden="true">keyboard_arrow_down</span>
           </a>
@@ -226,9 +244,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- 3. Ongoing Campaigns (Single-Card Full-Width Carousel) -->
-      <section id="campaigns" class="bg-navy text-on-navy py-10">
-        <div class="max-w-[1200px] mx-auto px-4">
-          <div class="flex items-center justify-center mb-4">
+      <section id="campaigns" class="bg-navy text-on-navy py-8 md:py-10">
+        <div class="w-full">
+          <div class="flex items-center justify-center mb-4 px-4">
             <span class="font-label text-xs text-primary uppercase tracking-widest text-center">ONGOING CAMPAIGNS</span>
           </div>
 
@@ -651,6 +669,26 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       el.textContent = d > 0 ? d + (d === 1 ? ' day left' : ' days left') : 'Closed';
     }
   });
+})();
+</script>
+<script>
+(function () {
+  /* The flag rises a little as the visitor scrolls down. */
+  var flags = [].slice.call(document.querySelectorAll('[data-flag-rise]'));
+  var hero = document.getElementById('home');
+  if (!flags.length || !hero) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var p = Math.min(Math.max(window.pageYOffset / ((hero.offsetHeight || 600) * 0.9), 0), 1);
+    flags.forEach(function (el) {
+      var max = parseFloat(el.getAttribute('data-flag-rise')) || 80;
+      el.style.transform = 'translate3d(0,' + (-p * max).toFixed(1) + 'px,0)';
+    });
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } }, { passive: true });
+  update();
 })();
 </script>
 </body></html>

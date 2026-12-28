@@ -45,11 +45,11 @@ globalThis.tailwind.config = {
       },
       fontFamily: {
         'logo': ['"Caprasimo"', 'sans-serif'],
-        'display': ['"Noto Sans Malayalam"', 'sans-serif'],
-        'headline': ['"Noto Sans Malayalam"', 'sans-serif'],
-        'title': ['"Inter"', 'sans-serif'],
-        'body': ['"Inter"', 'sans-serif'],
-        'label': ['"Inter"', 'sans-serif'],
+        'display': ['\"Anek Malayalam\"', 'sans-serif'],
+        'headline': ['\"Anek Malayalam\"', 'sans-serif'],
+        'title': ['\"Inter\"', '\"Anek Malayalam\"', 'sans-serif'],
+        'body': ['\"Inter\"', '\"Anek Malayalam\"', 'sans-serif'],
+        'label': ['\"Inter\"', '\"Anek Malayalam\"', 'sans-serif'],
       },
       fontSize: {
         'logo': ['28px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
@@ -79,7 +79,7 @@ globalThis.tailwind.config = {
 };
 if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
-  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Inter:wght@400;500;600;700&amp;family=Manjari:wght@400;700&amp;family=Noto+Sans+Malayalam:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Inter:wght@400;500;600;700&amp;family=Anek+Malayalam:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
     .material-symbols-outlined {
@@ -97,10 +97,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       font-family: "Cooper Black", "Caprasimo", serif;
     }
     .font-manjari {
-      font-family: "Manjari", "Noto Sans Malayalam", sans-serif;
+      font-family: "Anek Malayalam", sans-serif;
     }
     .font-malayalam {
-      font-family: "Noto Sans Malayalam", sans-serif;
+      font-family: "Anek Malayalam", sans-serif;
     }
     .about-skssf-cooper-heading {
       white-space: nowrap;
@@ -108,6 +108,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       line-height: 1.05;
     }
   </style>
+<style>body{font-family:"Inter","Anek Malayalam",system-ui,sans-serif}</style>
 </head>
 <body class="bg-surface text-on-surface font-body antialiased">
   <div class="min-h-[1024px] flex flex-col overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">

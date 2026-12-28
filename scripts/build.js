@@ -148,7 +148,7 @@ function slide(c) {
         <a href="${esc(link)}"${ext} class="absolute bottom-[14px] left-1/2 -translate-x-1/2 whitespace-nowrap font-label text-[14px] font-semibold text-white hover:underline decoration-1 underline-offset-4 drop-shadow-sm">Know More →</a>` : '';
   return `<article${ends} class="campaign-slide shrink-0 w-full snap-start snap-always">
         <h3 class="sr-only">${esc(c.title)}</h3>
-        <div class="relative aspect-[16/9] w-full rounded-xl overflow-hidden shadow-lg border border-navy-muted/20 bg-navy">
+        <div class="relative w-full aspect-[16/9] lg:aspect-auto lg:h-[min(56.25vw,86vh)] overflow-hidden bg-navy">
           <img loading="lazy" src="${esc(rel(c.poster))}" alt="${esc(c.title)}" class="w-full h-full object-cover block">
           <div class="pointer-events-none absolute inset-x-0 bottom-0 h-[40px] bg-gradient-to-t from-black/55 to-transparent" aria-hidden="true"></div>${a}
         </div>

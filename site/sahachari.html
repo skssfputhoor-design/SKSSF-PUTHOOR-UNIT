@@ -45,11 +45,11 @@ globalThis.tailwind.config = {
       },
       fontFamily: {
         'logo': ['"Caprasimo"', 'sans-serif'],
-        'display': ['"Noto Sans Malayalam"', 'sans-serif'],
-        'headline': ['"Noto Sans Malayalam"', 'sans-serif'],
-        'title': ['"Inter"', 'sans-serif'],
-        'body': ['"Inter"', 'sans-serif'],
-        'label': ['"Inter"', 'sans-serif'],
+        'display': ['\"Anek Malayalam\"', 'sans-serif'],
+        'headline': ['\"Anek Malayalam\"', 'sans-serif'],
+        'title': ['\"Inter\"', '\"Anek Malayalam\"', 'sans-serif'],
+        'body': ['\"Inter\"', '\"Anek Malayalam\"', 'sans-serif'],
+        'label': ['\"Inter\"', '\"Anek Malayalam\"', 'sans-serif'],
       },
       fontSize: {
         'logo': ['28px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
@@ -79,7 +79,7 @@ globalThis.tailwind.config = {
 };
 if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
-  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Inter:wght@400;500;600;700&amp;family=Manjari:wght@400;700&amp;family=Noto+Sans+Malayalam:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Inter:wght@400;500;600;700&amp;family=Anek+Malayalam:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
     .material-symbols-outlined {
@@ -97,9 +97,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       font-family: "Cooper Black", "Caprasimo", serif;
     }
     .font-malayalam {
-      font-family: "Noto Sans Malayalam", sans-serif;
+      font-family: "Anek Malayalam", sans-serif;
     }
   </style>
+<style>body{font-family:"Inter","Anek Malayalam",system-ui,sans-serif}</style>
 </head>
 <body class="bg-surface text-on-surface font-body antialiased overflow-x-hidden">
   <div class="min-h-[884px] flex flex-col overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
@@ -223,8 +224,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="rounded-lg bg-navy/5 border border-outline-variant px-3 py-2.5 flex items-start gap-2">
               <span class="material-symbols-outlined text-navy text-base shrink-0 mt-0.5" aria-hidden="true">lock</span>
               <p class="font-body text-[11px] text-on-surface-variant leading-relaxed">
-            Your details are not stored on this website. The button opens WhatsApp with your application already written. We receive it only after you press <strong>Send</strong> in WhatsApp. If any documents are needed, our team will contact you by phone or WhatsApp.
-            <span class="block font-malayalam mt-1">ഈ വെബ്സൈറ്റിൽ നിങ്ങളുടെ വിവരങ്ങൾ സൂക്ഷിക്കുന്നില്ല. ബട്ടൺ അമർത്തുമ്പോൾ അപേക്ഷ എഴുതിയ നിലയിൽ WhatsApp തുറക്കും. WhatsApp ൽ <strong>Send</strong> അമർത്തിയാൽ മാത്രമേ അപേക്ഷ ഞങ്ങൾക്ക് ലഭിക്കൂ. രേഖകൾ ആവശ്യമെങ്കിൽ ഞങ്ങൾ ഫോണിലൂടെയോ WhatsApp വഴിയോ ബന്ധപ്പെടും.</span>
+            Your details are not stored on this website. The button copies your application and opens our committee WhatsApp group. Join the group, paste the message and press <strong>Send</strong>. We receive it only after you press Send. After that, a committee member will remove you from the group. This is normal, and it keeps your details private. If any documents are needed, our team will contact you.
+            <span class="block font-malayalam mt-1">ഈ വെബ്സൈറ്റിൽ നിങ്ങളുടെ വിവരങ്ങൾ സൂക്ഷിക്കുന്നില്ല. ബട്ടൺ അമർത്തുമ്പോൾ അപേക്ഷ കോപ്പി ചെയ്ത് ഞങ്ങളുടെ കമ്മിറ്റി WhatsApp ഗ്രൂപ്പ് തുറക്കും. ഗ്രൂപ്പിൽ ചേർന്ന് സന്ദേശം Paste ചെയ്ത് <strong>Send</strong> അമർത്തണം. Send അമർത്തിയാൽ മാത്രമേ അപേക്ഷ ലഭിക്കൂ. അതിനു ശേഷം കമ്മിറ്റി ഭാരവാഹി നിങ്ങളെ ഗ്രൂപ്പിൽ നിന്ന് നീക്കം ചെയ്യും. ഇത് സാധാരണ നടപടിയാണ്, നിങ്ങളുടെ വിവരങ്ങൾ സ്വകാര്യമായി നിലനിർത്താനുമാണ്. രേഖകൾ ആവശ്യമെങ്കിൽ ഞങ്ങൾ ബന്ധപ്പെടും.</span>
           </p>
             </div>
 
@@ -232,8 +233,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div id="form-success" class="hidden rounded-md bg-cta/15 border border-cta px-3 py-3 text-xs font-body font-medium text-on-surface flex items-start gap-2" role="status" aria-live="polite">
               <span class="material-symbols-outlined text-cta text-base shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
               <div class="flex flex-col gap-1">
-                <span>WhatsApp has been opened with your application. Please press <strong>Send</strong> in WhatsApp. We receive your application only after you do.</span>
-            <span class="font-malayalam text-[12px] text-navy">നിങ്ങളുടെ അപേക്ഷ എഴുതിയ നിലയിൽ WhatsApp തുറന്നിട്ടുണ്ട്. WhatsApp ൽ <strong>Send</strong> അമർത്തുക. Send അമർത്തിയാൽ മാത്രമേ അപേക്ഷ ഞങ്ങൾക്ക് ലഭിക്കൂ.</span>
+                <span class="font-semibold">Your application is ready and copied. One more step:</span>
+            <ol class="list-decimal pl-5 text-[12px] leading-relaxed font-normal">
+              <li>WhatsApp opens our committee group. Tap <strong>Join group</strong>.</li>
+              <li>Long-press the message box and choose <strong>Paste</strong>.</li>
+              <li>Press <strong>Send</strong>. We receive your application only after you do.</li>
+            </ol>
+            <span class="font-malayalam text-[12px] text-navy">അപേക്ഷ കോപ്പി ചെയ്തിട്ടുണ്ട്. ഇനി: 1) WhatsApp ൽ <strong>Join group</strong> അമർത്തുക. 2) സന്ദേശ ബോക്സിൽ അമർത്തിപ്പിടിച്ച് <strong>Paste</strong> ചെയ്യുക. 3) <strong>Send</strong> അമർത്തുക. Send അമർത്തിയാൽ മാത്രമേ അപേക്ഷ ഞങ്ങൾക്ക് ലഭിക്കൂ.</span>
+            <textarea id="wa-message-fin" readonly rows="6" class="mt-1 w-full rounded-md border border-outline-variant bg-white px-3 py-2 text-[12px] font-body font-normal text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" aria-label="Your application text"></textarea>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button type="button" data-copy-message="wa-message-fin" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-outline-variant text-on-surface font-label text-xs font-semibold">Copy again</button>
+              <a href="https://chat.whatsapp.com/GwsNGGWyP4U4vOOacsk1fR?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-cta text-on-cta font-label text-xs font-semibold">Open WhatsApp group</a>
+            </div>
               </div>
             </div>
 
@@ -411,16 +422,26 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="rounded-lg bg-navy/5 border border-outline-variant px-3 py-2.5 flex items-start gap-2">
             <span class="material-symbols-outlined text-navy text-base shrink-0 mt-0.5" aria-hidden="true">lock</span>
             <p class="font-body text-[11px] text-on-surface-variant leading-relaxed">
-            Your details are not stored on this website. The button opens WhatsApp with your application already written. We receive it only after you press <strong>Send</strong> in WhatsApp. If any documents are needed, our team will contact you by phone or WhatsApp.
-            <span class="block font-malayalam mt-1">ഈ വെബ്സൈറ്റിൽ നിങ്ങളുടെ വിവരങ്ങൾ സൂക്ഷിക്കുന്നില്ല. ബട്ടൺ അമർത്തുമ്പോൾ അപേക്ഷ എഴുതിയ നിലയിൽ WhatsApp തുറക്കും. WhatsApp ൽ <strong>Send</strong> അമർത്തിയാൽ മാത്രമേ അപേക്ഷ ഞങ്ങൾക്ക് ലഭിക്കൂ. രേഖകൾ ആവശ്യമെങ്കിൽ ഞങ്ങൾ ഫോണിലൂടെയോ WhatsApp വഴിയോ ബന്ധപ്പെടും.</span>
+            Your details are not stored on this website. The button copies your application and opens our committee WhatsApp group. Join the group, paste the message and press <strong>Send</strong>. We receive it only after you press Send. After that, a committee member will remove you from the group. This is normal, and it keeps your details private. If any documents are needed, our team will contact you.
+            <span class="block font-malayalam mt-1">ഈ വെബ്സൈറ്റിൽ നിങ്ങളുടെ വിവരങ്ങൾ സൂക്ഷിക്കുന്നില്ല. ബട്ടൺ അമർത്തുമ്പോൾ അപേക്ഷ കോപ്പി ചെയ്ത് ഞങ്ങളുടെ കമ്മിറ്റി WhatsApp ഗ്രൂപ്പ് തുറക്കും. ഗ്രൂപ്പിൽ ചേർന്ന് സന്ദേശം Paste ചെയ്ത് <strong>Send</strong> അമർത്തണം. Send അമർത്തിയാൽ മാത്രമേ അപേക്ഷ ലഭിക്കൂ. അതിനു ശേഷം കമ്മിറ്റി ഭാരവാഹി നിങ്ങളെ ഗ്രൂപ്പിൽ നിന്ന് നീക്കം ചെയ്യും. ഇത് സാധാരണ നടപടിയാണ്, നിങ്ങളുടെ വിവരങ്ങൾ സ്വകാര്യമായി നിലനിർത്താനുമാണ്. രേഖകൾ ആവശ്യമെങ്കിൽ ഞങ്ങൾ ബന്ധപ്പെടും.</span>
           </p>
           </div>
           <div id="equip-form-error" class="hidden rounded-md bg-red-50 border border-red-200 px-3 py-2.5 text-xs font-body text-red-800" role="alert"></div>
             <div id="equip-form-success" class="hidden rounded-md bg-cta/15 border border-cta px-3 py-3 text-xs font-body font-medium text-on-surface flex items-start gap-2" role="status" aria-live="polite">
               <span class="material-symbols-outlined text-cta text-base shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
               <div class="flex flex-col gap-1">
-                <span>WhatsApp has been opened with your application. Please press <strong>Send</strong> in WhatsApp. We receive your application only after you do.</span>
-            <span class="font-malayalam text-[12px] text-navy">നിങ്ങളുടെ അപേക്ഷ എഴുതിയ നിലയിൽ WhatsApp തുറന്നിട്ടുണ്ട്. WhatsApp ൽ <strong>Send</strong> അമർത്തുക. Send അമർത്തിയാൽ മാത്രമേ അപേക്ഷ ഞങ്ങൾക്ക് ലഭിക്കൂ.</span>
+                <span class="font-semibold">Your application is ready and copied. One more step:</span>
+            <ol class="list-decimal pl-5 text-[12px] leading-relaxed font-normal">
+              <li>WhatsApp opens our committee group. Tap <strong>Join group</strong>.</li>
+              <li>Long-press the message box and choose <strong>Paste</strong>.</li>
+              <li>Press <strong>Send</strong>. We receive your application only after you do.</li>
+            </ol>
+            <span class="font-malayalam text-[12px] text-navy">അപേക്ഷ കോപ്പി ചെയ്തിട്ടുണ്ട്. ഇനി: 1) WhatsApp ൽ <strong>Join group</strong> അമർത്തുക. 2) സന്ദേശ ബോക്സിൽ അമർത്തിപ്പിടിച്ച് <strong>Paste</strong> ചെയ്യുക. 3) <strong>Send</strong> അമർത്തുക. Send അമർത്തിയാൽ മാത്രമേ അപേക്ഷ ഞങ്ങൾക്ക് ലഭിക്കൂ.</span>
+            <textarea id="wa-message-equip" readonly rows="6" class="mt-1 w-full rounded-md border border-outline-variant bg-white px-3 py-2 text-[12px] font-body font-normal text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" aria-label="Your application text"></textarea>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button type="button" data-copy-message="wa-message-equip" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-outline-variant text-on-surface font-label text-xs font-semibold">Copy again</button>
+              <a href="https://chat.whatsapp.com/GwsNGGWyP4U4vOOacsk1fR?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-cta text-on-cta font-label text-xs font-semibold">Open WhatsApp group</a>
+            </div>
               </div>
             </div>
 
@@ -590,18 +611,44 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       });
 
   // ---------------------------------------------------------------
-  // WhatsApp number that receives the applications (country code, no + or spaces).
+  // WhatsApp GROUP (committee officers) that receives the applications.
   // To change it later, edit only this line.
-  const WA_NUMBER = '97466215206';
+  const WA_GROUP = 'https://chat.whatsapp.com/GwsNGGWyP4U4vOOacsk1fR?s=cl&p=a&iam=2';
   // ---------------------------------------------------------------
   const FOOT = '\n\n(SKSSF പുത്തൂർ യൂണിറ്റ് വെബ്സൈറ്റ് വഴി)';
 
-  function openWhatsApp(text) {
-    const url = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text);
+  function copySync(text) {
+    let ok = false;
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '0'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
+      ok = !!(document.execCommand && document.execCommand('copy'));
+      ta.remove();
+    } catch (e) { ok = false; }
+    try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).catch(function () {}); } catch (e) {}
+    return ok;
+  }
+  function openGroup() {
     const a = document.createElement('a');
-    a.href = url; a.target = '_blank'; a.rel = 'noopener';
+    a.href = WA_GROUP; a.target = '_blank'; a.rel = 'noopener';
     document.body.appendChild(a); a.click(); a.remove();
   }
+  function sendToGroup(text, textareaId) {
+    const ta = document.getElementById(textareaId);
+    if (ta) ta.value = text;
+    copySync(text);
+    openGroup();
+  }
+  document.querySelectorAll('[data-copy-message]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const ta = document.getElementById(btn.getAttribute('data-copy-message'));
+      if (!ta) return;
+      copySync(ta.value); ta.focus(); ta.select();
+      const old = btn.textContent; btn.textContent = 'Copied ✓'; setTimeout(function () { btn.textContent = old; }, 1800);
+    });
+  });
   function val(f, name) { const el = f.elements[name]; return el ? el.value.trim() : ''; }
   function showError(box, msg) { if (box) { box.textContent = msg; box.classList.remove('hidden'); } }
   function resetBoxes(err, ok) { if (err) { err.classList.add('hidden'); err.textContent = ''; } if (ok) ok.classList.add('hidden'); }
@@ -624,7 +671,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       }
       const msg = '*സഹചാരി - സാമ്പത്തിക / ചികിത്സാ സഹായ അപേക്ഷ*\n\n' +
         'പേര്: ' + name + '\nഫോൺ: ' + phone + '\nവീട്ടുപേര്: ' + house + '\nരോഗവിവരം: ' + disease + FOOT;
-      openWhatsApp(msg);
+      sendToGroup(msg, 'wa-message-fin');
       if (successBox) { successBox.classList.remove('hidden'); if (successBox.scrollIntoView) successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
     });
   }
@@ -666,7 +713,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const msg = '*സഹചാരി - മെഡിക്കൽ ഉപകരണ സഹായ അപേക്ഷ*\n\n' +
         'രോഗിയുടെ പേര്: ' + patientName + '\nവീട്ടുപേര്: ' + houseName + '\nഫോൺ: ' + phoneRaw +
         '\nആവശ്യമായ ഉപകരണം: ' + items + '\nരോഗം / അവസ്ഥ: ' + diseaseCondition + '\nആവശ്യപ്പെടുന്നതിനുള്ള കാരണം: ' + equipmentReason + FOOT;
-      openWhatsApp(msg);
+      sendToGroup(msg, 'wa-message-equip');
       if (equipSuccessBox) { equipSuccessBox.classList.remove('hidden'); if (equipSuccessBox.scrollIntoView) equipSuccessBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
     });
   }
