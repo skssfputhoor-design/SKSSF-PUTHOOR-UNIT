@@ -1,6 +1,12 @@
 {
   "campaigns": [
     {
+      "builtin": false,
+      "end_date": "2026-12-31",
+      "title": "തണലോരം പ്രോ​ഗ്രാം",
+      "poster": "/assets/uploads/copy-of-copy-of-designs-document-a4-46-.png"
+    },
+    {
       "title": "Swahwah",
       "poster": "/assets/uploads/campaign-swahwah.jpg",
       "link": "swahwah.html",
@@ -20,12 +26,6 @@
       "link": "noor-masjid.html",
       "end_date": "",
       "builtin": true
-    },
-    {
-      "builtin": false,
-      "end_date": "2026-12-31",
-      "title": "തണലോരം പ്രോ​ഗ്രാം",
-      "poster": "/assets/uploads/copy-of-copy-of-designs-document-a4-46-.png"
     }
   ]
 }
